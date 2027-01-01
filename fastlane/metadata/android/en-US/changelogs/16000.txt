@@ -1,0 +1,9 @@
+ - **follow** add speed settings for swiping and gyroscope
+ - **meteors** add speed setting
+ - **meteors** show frequency as average time between meteors
+ - **nebula** add drift speed setting
+ - **settings** add explanation for depth of field
+ - **constellations** add opacity setting for connecting lines
+ - **scene** release star scene when the wallpaper engine is destroyed
+ - **scene** avoid needless resets and empty first frame
+ - and more

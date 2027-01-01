@@ -1,3 +1,24 @@
+## [v0.0.16](https://github.com/ffalt/starfield/compare/v0.0.15...v0.0.16) (2027-01-01)
+
+### Features
+
+ - **follow** add speed settings for swiping and gyroscope ([c410d0f3a99a9f5](https://github.com/ffalt/starfield/commit/c410d0f3a99a9f5c23eefcaec2a01846a190bbd8))
+ - **meteors** add speed setting ([f10e4318d72dbba](https://github.com/ffalt/starfield/commit/f10e4318d72dbba6580b5979c79dc02849fe90bf))
+ - **nebula** add drift speed setting ([e164554949b5ce2](https://github.com/ffalt/starfield/commit/e164554949b5ce29c2a0ffb2814410dfcefd35d0))
+ - **constellations** add opacity setting for connecting lines ([b10132703a1a61d](https://github.com/ffalt/starfield/commit/b10132703a1a61d2c8b8c548a2a3fdc89380fd98))
+
+### Bug Fixes
+
+ - **meteors** show frequency as average time between meteors ([74355fec501727c](https://github.com/ffalt/starfield/commit/74355fec501727cc1788c48a4080623c198703f5))
+ - **settings** add explanation for depth of field ([73a7404b0fac0ed](https://github.com/ffalt/starfield/commit/73a7404b0fac0ed063c5521bf6ce31e12a53acff))
+ - **scene** release star scene when the wallpaper engine is destroyed ([7230c326bd6edde](https://github.com/ffalt/starfield/commit/7230c326bd6edde32b2e575c7ed476e43b03f6a2))
+ - **scene** avoid needless resets and empty first frame ([510ef53154b9cba](https://github.com/ffalt/starfield/commit/510ef53154b9cba95dfaff68f4f349e57b2971b0))
+ - **settings** keep reset dialog, scroll position and speed labels ([5ca8f4ef1689af2](https://github.com/ffalt/starfield/commit/5ca8f4ef1689af25bb9108f553f0794e227aaed3))
+ - **view** release surface on destroy to avoid render thread crash ([06c7338e6f7d0c9](https://github.com/ffalt/starfield/commit/06c7338e6f7d0c98ed33f6f09e6dc918b9148177))
+ - **build** limit fdroid changelogs length ([512f3a984539d65](https://github.com/ffalt/starfield/commit/512f3a984539d6511a09eb51a44d137e810b577b))
+ - **build** use JDK 21 ([6f4a3de3b13abb3](https://github.com/ffalt/starfield/commit/6f4a3de3b13abb3a7294af28f681edbc51568ec7))
+ - **license** clarify contact note ([67ae7b731982b33](https://github.com/ffalt/starfield/commit/67ae7b731982b3360ccbe06934b97e5597968451))
+
 ## [v0.0.15](https://github.com/ffalt/starfield/compare/v0.0.14...v0.0.15) (2026-09-26)
 
 ### Features
