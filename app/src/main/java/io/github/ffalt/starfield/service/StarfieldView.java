@@ -87,5 +87,6 @@ public class StarfieldView extends SurfaceView implements SurfaceHolder.Callback
     @Override
     public void surfaceDestroyed(@NonNull SurfaceHolder holder) {
         scene.onSurfaceDestroyed();
+        holder.getSurface().release();
     }
 }
