@@ -3,4 +3,7 @@
     <issue id="MissingTranslation" severity="ignore" />
     <issue id="MergeRootFrame" severity="ignore" />
     <issue id="UsingOnClickInXml" severity="informational" />
+    <issue id="ObsoleteLintCustomCheck">
+        <ignore regexp="androidx\.lifecycle" />
+    </issue>
 </lint>
