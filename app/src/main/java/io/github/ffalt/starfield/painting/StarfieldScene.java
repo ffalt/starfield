@@ -537,6 +537,7 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
         unregisterOnSharedPreferenceChanged(context);
         unregisterBatteryListener(context);
         recycleBgBitmap();
+        starfield = null;
         mContext = null;
     }
 
