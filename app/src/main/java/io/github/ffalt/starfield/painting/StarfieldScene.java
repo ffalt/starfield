@@ -102,6 +102,9 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
     }
 
     public void onUpdateSize(int width, int height) {
+        if (sizeInitialized && width == opts.width && height == opts.height) {
+            return;
+        }
         opts.updateBounds(width, height);
         bgRect.set(0, 0, width, height);
         sizeInitialized = true;
@@ -583,6 +586,7 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
             return;
         }
 
+        starfield.move();
         final SurfaceHolder holder = getSurface();
         Canvas c = null;
         try {
@@ -597,9 +601,6 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
             if (c != null) {
                 holder.unlockCanvasAndPost(c);
             }
-        }
-        if (visible) {
-            starfield.move();
         }
     }
 }
