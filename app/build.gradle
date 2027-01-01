@@ -2,12 +2,6 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-static def calculateAndroidVersionCode(versionName) {
-    def (major, minor, patch, build) = versionName.replace("v", "").tokenize('.')
-    (major, minor, patch, build) = [major, minor, patch, build].collect { it == null ? 0 : it.toInteger() }
-    return (major * 1000 * 1000 * 1000) + (minor * 1000 * 1000) + (patch * 1000) + build
-}
-
 android {
     namespace = "io.github.ffalt.starfield"
     compileSdk = 37
@@ -16,7 +10,7 @@ android {
         applicationId = "io.github.ffalt.starfield"
         minSdk = 26
         targetSdk = 37
-        versionCode = calculateAndroidVersionCode(project.version)
+        versionCode = providers.gradleProperty("versionCode").get().toInteger()
         versionName = project.version
     }
 

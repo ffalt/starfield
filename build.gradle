@@ -153,13 +153,14 @@ tasks.register('bumpReleaseVersion') {
     // update file
     def propsFile = file("${rootDir}/gradle.properties")
     def propsText = propsFile.text.replace(project.version, nextVersion)
+            .replaceFirst(/(?m)^versionCode=\d+$/, "versionCode=${calculateAndroidVersionCode(nextVersion)}")
     propsFile.text = propsText
 
     // commit
     ['git', 'add', 'gradle.properties'].execute().waitFor()
     ['git', 'commit', '-m', "Bump version to ${nextVersion}"].execute().waitFor()
     // sign commit
-    'git commit --amend --no-edit --allow-empty -s'.execute() // sign commit
+    'git commit --amend --no-edit --allow-empty -s'.execute().waitFor() // sign commit
 }
 
 tasks.register('prepareReleaseTag') {
@@ -190,7 +191,7 @@ tasks.register('release') {
         // commit changelog
         ['git', 'commit', '-a', '-m', "Release ${project.version}"].execute().waitFor()
         // sign commit
-        'git commit --amend --no-edit --allow-empty -s'.execute()
+        'git commit --amend --no-edit --allow-empty -s'.execute().waitFor()
         // add final release tag
         ['git', 'tag', project.version].execute().waitFor()
         println("To publish the commit and tag: git push --atomic origin main ${project.version}")
