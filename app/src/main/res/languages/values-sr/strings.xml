@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Највећа брзина</string>
     <string name="settings_depth">Дубина поља</string>
+    <string name="settings_depth_summary">Колико далеко звезде почињу. Уз веће вредности појављују се ближе средишту и треба им више времена да стигну до вас.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Ресетовати подешавања?</string>
     <string name="reset_settings_confirmation">Да ли сте сигурни да желите да вратите сва подешавања на подразумеване вредности?</string>

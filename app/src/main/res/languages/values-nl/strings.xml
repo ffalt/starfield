@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Maximumsnelheid</string>
     <string name="settings_depth">Scherptediepte</string>
+    <string name="settings_depth_summary">Hoe ver weg sterren beginnen. Bij hogere waarden verschijnen ze dichter bij het midden en duurt het langer voordat ze je bereiken.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Instellingen resetten?</string>
     <string name="reset_settings_confirmation">Weet je zeker dat je alle instellingen wilt terugzetten naar de standaardwaarden?</string>

@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Kasi ya juu zaidi</string>
     <string name="settings_depth">Kina cha sehemu</string>
+    <string name="settings_depth_summary">Umbali ambapo nyota huanzia. Thamani kubwa huzifanya zionekane karibu zaidi na katikati na zichukue muda mrefu zaidi kukufikia.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Uweke mipangilio upya?</string>
     <string name="reset_settings_confirmation">Una uhakika unataka kurejesha mipangilio yote kwenye thamani chaguomsingi?</string>

@@ -409,7 +409,7 @@
             android:defaultValue="@integer/depth_default"
             android:key="depth"
             android:max="@integer/depth_max"
-            android:summary="@string/settings_max_speed_summary"
+            android:summary="@string/settings_depth_summary"
             android:title="@string/settings_depth"
             app:iconSpaceReserved="false"
             app:min="@integer/depth_min"

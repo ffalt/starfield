@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">بیشترین سرعت</string>
     <string name="settings_depth">عمق میدان</string>
+    <string name="settings_depth_summary">فاصله‌ای که ستارگان از آن شروع می‌کنند. با مقادیر بالاتر، نزدیک‌تر به مرکز ظاهر می‌شوند و دیرتر به شما می‌رسند.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">تنظیمات بازنشانی شود؟</string>
     <string name="reset_settings_confirmation">آیا مطمئن هستید که می‌خواهید همه تنظیمات را به مقادیر پیش‌فرض بازگردانید؟</string>

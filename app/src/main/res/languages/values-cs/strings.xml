@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Maximální rychlost</string>
     <string name="settings_depth">Hloubka ostrosti</string>
+    <string name="settings_depth_summary">Jak daleko hvězdy začínají. Při vyšších hodnotách se objevují blíže středu a trvá jim déle, než k vám doletí.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Obnovit nastavení?</string>
     <string name="reset_settings_confirmation">Opravdu chcete obnovit všechna nastavení na výchozí hodnoty?</string>

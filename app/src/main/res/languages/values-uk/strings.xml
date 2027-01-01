@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Максимальна швидкість</string>
     <string name="settings_depth">Глибина різкості</string>
+    <string name="settings_depth_summary">Наскільки далеко з’являються зорі. За вищих значень вони виникають ближче до центру й довше летять до вас.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Скинути налаштування?</string>
     <string name="reset_settings_confirmation">Справді повернути всі налаштування до стандартних значень?</string>

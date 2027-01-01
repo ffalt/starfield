@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Velocità massima</string>
     <string name="settings_depth">Profondità di campo</string>
+    <string name="settings_depth_summary">Quanto lontano partono le stelle. Con valori più alti appaiono più vicine al centro e impiegano più tempo a raggiungerti.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Reimpostare le impostazioni?</string>
     <string name="reset_settings_confirmation">Vuoi davvero ripristinare tutte le impostazioni ai valori predefiniti?</string>

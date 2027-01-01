@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">En yüksek hız</string>
     <string name="settings_depth">Alan derinliği</string>
+    <string name="settings_depth_summary">Yıldızların ne kadar uzaktan başladığı. Yüksek değerlerde merkeze daha yakın belirirler ve size ulaşmaları daha uzun sürer.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Ayarlar sıfırlansın mı?</string>
     <string name="reset_settings_confirmation">Tüm ayarları varsayılan değerlerine döndürmek istediğinizden emin misiniz?</string>

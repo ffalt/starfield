@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Maksymalna prędkość</string>
     <string name="settings_depth">Głębia ostrości</string>
+    <string name="settings_depth_summary">Jak daleko zaczynają gwiazdy. Przy wyższych wartościach pojawiają się bliżej środka i dłużej do ciebie docierają.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Zresetować ustawienia?</string>
     <string name="reset_settings_confirmation">Czy na pewno chcesz przywrócić wszystkie ustawienia do wartości domyślnych?</string>

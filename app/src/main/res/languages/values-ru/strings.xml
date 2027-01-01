@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary"></string>
     <string name="settings_max_speed">Максимальная скорость</string>
     <string name="settings_depth">Глубина резкости</string>
+    <string name="settings_depth_summary">Насколько далеко появляются звёзды. При больших значениях они возникают ближе к центру и дольше летят до вас.</string>
     <string name="settings_max_speed_summary"></string>
     <string name="reset_settings_title">Сбросить настройки?</string>
     <string name="reset_settings_confirmation">Вы уверены, что хотите вернуть все настройки к значениям по умолчанию?</string>

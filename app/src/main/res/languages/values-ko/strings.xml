@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">최대 속도</string>
     <string name="settings_depth">피사계 심도</string>
+    <string name="settings_depth_summary">별이 출발하는 거리입니다. 값을 높이면 별이 중심에 더 가깝게 나타나고 다가오는 데 더 오래 걸립니다.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">설정을 초기화할까요?</string>
     <string name="reset_settings_confirmation">모든 설정을 기본값으로 되돌리시겠습니까?</string>

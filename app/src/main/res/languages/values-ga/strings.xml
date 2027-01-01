@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Uasluas</string>
     <string name="settings_depth">Doimhneacht an réimse</string>
+    <string name="settings_depth_summary">Cé chomh fada uait is a thosaíonn na réaltaí. Le luachanna níos airde, feictear iad níos gaire don lár agus tógann sé níos mó ama orthu tú a shroicheadh.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Athshocraigh na socruithe?</string>
     <string name="reset_settings_confirmation">An bhfuil tú cinnte gur mian leat gach socrú a chur ar ais chuig a luachanna réamhshocraithe?</string>

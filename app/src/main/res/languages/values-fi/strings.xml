@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Enimmäisnopeus</string>
     <string name="settings_depth">Terävyysalue</string>
+    <string name="settings_depth_summary">Kuinka kaukaa tähdet lähtevät. Suuremmilla arvoilla ne ilmestyvät lähemmäs keskustaa ja saavuttavat sinut hitaammin.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Palautetaanko asetukset?</string>
     <string name="reset_settings_confirmation">Haluatko varmasti palauttaa kaikki asetukset oletusarvoihin?</string>

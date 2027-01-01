@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">最大速度</string>
     <string name="settings_depth">被写界深度</string>
+    <string name="settings_depth_summary">星が出現する距離です。値を大きくすると、より中心の近くに現れ、手前に届くまでの時間が長くなります。</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">設定をリセットしますか？</string>
     <string name="reset_settings_confirmation">すべての設定を初期値に戻してもよろしいですか？</string>

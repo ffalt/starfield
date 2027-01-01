@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Kecepatan maksimum</string>
     <string name="settings_depth">Kedalaman bidang</string>
+    <string name="settings_depth_summary">Seberapa jauh bintang bermula. Nilai yang lebih tinggi membuatnya muncul lebih dekat ke tengah dan lebih lama mencapai Anda.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Atur ulang pengaturan?</string>
     <string name="reset_settings_confirmation">Yakin ingin mengembalikan semua pengaturan ke nilai default?</string>

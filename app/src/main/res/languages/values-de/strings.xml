@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary"></string>
     <string name="settings_max_speed">Maximale Geschwindigkeit</string>
     <string name="settings_depth">Tiefenfeld</string>
+    <string name="settings_depth_summary">Wie weit entfernt die Sterne starten. Bei höheren Werten erscheinen sie näher an der Mitte und brauchen länger, bis sie dich erreichen.</string>
     <string name="settings_max_speed_summary"></string>
     <string name="reset_settings_title">Einstellungen zurücksetzen?</string>
     <string name="reset_settings_confirmation">Wollen sie wirklich alle Einstellungen auf Standardwerte zurücksetzen?</string>

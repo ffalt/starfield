@@ -49,6 +49,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Maximum speed</string>
     <string name="settings_depth">Depth of field</string>
+    <string name="settings_depth_summary">How far away stars start. Higher values make them appear closer to the center and take longer to reach you.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Reset settings?</string>
     <string name="reset_settings_confirmation">Are you sure you want to revert all settings to their default values?</string>

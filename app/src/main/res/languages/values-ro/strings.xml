@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Viteză maximă</string>
     <string name="settings_depth">Profunzimea câmpului</string>
+    <string name="settings_depth_summary">Cât de departe pornesc stelele. La valori mai mari apar mai aproape de centru și au nevoie de mai mult timp ca să ajungă la tine.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Resetezi setările?</string>
     <string name="reset_settings_confirmation">Sigur vrei să restabilești toate setările la valorile implicite?</string>

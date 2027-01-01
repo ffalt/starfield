@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Velocitat màxima</string>
     <string name="settings_depth">Profunditat de camp</string>
+    <string name="settings_depth_summary">A quina distància comencen les estrelles. Amb valors més alts apareixen més a prop del centre i triguen més a arribar fins a tu.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Vols restablir la configuració?</string>
     <string name="reset_settings_confirmation">Segur que vols restablir tota la configuració als valors predeterminats?</string>

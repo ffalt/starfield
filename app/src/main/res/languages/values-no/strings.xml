@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Største hastighet</string>
     <string name="settings_depth">Dybdeskarphet</string>
+    <string name="settings_depth_summary">Hvor langt unna stjernene starter. Høyere verdier gjør at de dukker opp nærmere midten og bruker lengre tid på å nå deg.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Tilbakestille innstillingene?</string>
     <string name="reset_settings_confirmation">Er du sikker på at du vil tilbakestille alle innstillingene til standardverdiene?</string>

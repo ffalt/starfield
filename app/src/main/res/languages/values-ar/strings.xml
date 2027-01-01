@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">السرعة القصوى</string>
     <string name="settings_depth">عمق المجال</string>
+    <string name="settings_depth_summary">مدى بُعد نقطة انطلاق النجوم. تؤدي القيم الأعلى إلى ظهورها أقرب إلى المركز واستغراقها وقتًا أطول للوصول إليك.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">إعادة ضبط الإعدادات؟</string>
     <string name="reset_settings_confirmation">هل تريد بالتأكيد إعادة جميع الإعدادات إلى قيمها الافتراضية؟</string>

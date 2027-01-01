@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">அதிகபட்ச வேகம்</string>
     <string name="settings_depth">களத்தின் ஆழம்</string>
+    <string name="settings_depth_summary">நட்சத்திரங்கள் எவ்வளவு தொலைவில் தொடங்குகின்றன. அதிக மதிப்புகளில் அவை மையத்திற்கு அருகில் தோன்றி, உங்களை அடைய அதிக நேரம் எடுக்கும்.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">அமைப்புகளை மீட்டமைக்கவா?</string>
     <string name="reset_settings_confirmation">எல்லா அமைப்புகளையும் இயல்புநிலை மதிப்புகளுக்கு மாற்ற விரும்புகிறீர்களா?</string>

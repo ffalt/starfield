@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">最高速度</string>
     <string name="settings_depth">景深</string>
+    <string name="settings_depth_summary">星星出现时的距离。数值越大，星星出现的位置越靠近中心，飞到眼前所需的时间也越长。</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">重置设置？</string>
     <string name="reset_settings_confirmation">确定要将所有设置恢复为默认值吗？</string>

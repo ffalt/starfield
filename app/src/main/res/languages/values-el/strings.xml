@@ -50,6 +50,7 @@
     <string name="settings_min_speed_summary" />
     <string name="settings_max_speed">Μέγιστη ταχύτητα</string>
     <string name="settings_depth">Βάθος πεδίου</string>
+    <string name="settings_depth_summary">Πόσο μακριά ξεκινούν τα αστέρια. Με υψηλότερες τιμές εμφανίζονται πιο κοντά στο κέντρο και αργούν περισσότερο να σας φτάσουν.</string>
     <string name="settings_max_speed_summary" />
     <string name="reset_settings_title">Επαναφορά ρυθμίσεων;</string>
     <string name="reset_settings_confirmation">Θέλετε σίγουρα να επαναφέρετε όλες τις ρυθμίσεις στις προεπιλεγμένες τιμές;</string>
