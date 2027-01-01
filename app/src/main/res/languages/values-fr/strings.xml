@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Nombre de taches de nébuleuse</string>
     <string name="settings_nebula_opacity">Opacité</string>
     <string name="settings_nebula_opacity_summary">Visibilité des taches de nébuleuse</string>
+    <string name="settings_nebula_drift">Vitesse de dérive</string>
+    <string name="settings_nebula_drift_summary">Vitesse à laquelle la nébuleuse dérive d’elle-même</string>
     <string name="settings_nebula_movement">Intensité du mouvement</string>
-    <string name="settings_nebula_movement_summary">Ampleur du mouvement de la nébuleuse et de sa réaction à l’inclinaison et au balayage</string>
+    <string name="settings_nebula_movement_summary">Ampleur de la réaction de la nébuleuse à l’inclinaison et au balayage</string>
     <string name="settings_group_constellations">Constellations</string>
     <string name="settings_constellations_enable">Afficher les constellations</string>
     <string name="settings_constellations_enable_summary">Traversez les véritables motifs stellaires d’Orion, de la Grande Ourse, de Cassiopée et de 86 autres constellations</string>

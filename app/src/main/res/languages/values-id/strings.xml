@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Jumlah gumpalan nebula</string>
     <string name="settings_nebula_opacity">Opasitas</string>
     <string name="settings_nebula_opacity_summary">Seberapa terlihat gumpalan nebula</string>
+    <string name="settings_nebula_drift">Kecepatan hanyut</string>
+    <string name="settings_nebula_drift_summary">Seberapa cepat nebula hanyut dengan sendirinya</string>
     <string name="settings_nebula_movement">Intensitas gerakan</string>
-    <string name="settings_nebula_movement_summary">Seberapa kuat nebula bergerak dan bereaksi terhadap kemiringan serta usapan</string>
+    <string name="settings_nebula_movement_summary">Seberapa kuat nebula bereaksi terhadap kemiringan serta usapan</string>
     <string name="settings_group_constellations">Rasi bintang</string>
     <string name="settings_constellations_enable">Tampilkan rasi bintang</string>
     <string name="settings_constellations_enable_summary">Jelajahi pola bintang nyata Orion, Ursa Major, Cassiopeia, dan 86 lainnya</string>

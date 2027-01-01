@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Numero di macchie della nebulosa</string>
     <string name="settings_nebula_opacity">Opacità</string>
     <string name="settings_nebula_opacity_summary">Quanto sono visibili le macchie della nebulosa</string>
+    <string name="settings_nebula_drift">Velocità di deriva</string>
+    <string name="settings_nebula_drift_summary">Quanto velocemente la nebulosa si sposta da sola</string>
     <string name="settings_nebula_movement">Intensità del movimento</string>
-    <string name="settings_nebula_movement_summary">Quanto si muove la nebulosa e reagisce ai cambi di inclinazione e allo scorrimento</string>
+    <string name="settings_nebula_movement_summary">Quanto la nebulosa reagisce ai cambi di inclinazione e allo scorrimento</string>
     <string name="settings_group_constellations">Costellazioni</string>
     <string name="settings_constellations_enable">Mostra le costellazioni</string>
     <string name="settings_constellations_enable_summary">Vola attraverso i veri schemi stellari di Orione, Orsa Maggiore, Cassiopea e altri 86</string>

@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Número de manchas de nebulosa</string>
     <string name="settings_nebula_opacity">Opacidad</string>
     <string name="settings_nebula_opacity_summary">Qué tan visibles son las manchas de nebulosa</string>
+    <string name="settings_nebula_drift">Velocidad de deriva</string>
+    <string name="settings_nebula_drift_summary">Qué tan rápido se desplaza la nebulosa por sí sola</string>
     <string name="settings_nebula_movement">Intensidad de movimiento</string>
-    <string name="settings_nebula_movement_summary">Cuánto se mueve la nebulosa y reacciona a la inclinación y al deslizamiento</string>
+    <string name="settings_nebula_movement_summary">Cuánto reacciona la nebulosa a la inclinación y al deslizamiento</string>
     <string name="settings_group_constellations">Constelaciones</string>
     <string name="settings_constellations_enable">Mostrar constelaciones</string>
     <string name="settings_constellations_enable_summary">Vuela a través de los patrones estelares reales de Orion, Ursa Major, Cassiopeia y 86 más</string>

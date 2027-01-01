@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Nombre de taques de la nebulosa</string>
     <string name="settings_nebula_opacity">Opacitat</string>
     <string name="settings_nebula_opacity_summary">Com de visibles són les taques de la nebulosa</string>
+    <string name="settings_nebula_drift">Velocitat de deriva</string>
+    <string name="settings_nebula_drift_summary">Amb quina rapidesa es desplaça la nebulosa per si sola</string>
     <string name="settings_nebula_movement">Intensitat del moviment</string>
-    <string name="settings_nebula_movement_summary">Quant es mou la nebulosa i com reacciona a la inclinació i al lliscament</string>
+    <string name="settings_nebula_movement_summary">Com reacciona la nebulosa a la inclinació i al lliscament</string>
     <string name="settings_group_constellations">Constel·lacions</string>
     <string name="settings_constellations_enable">Mostra les constel·lacions</string>
     <string name="settings_constellations_enable_summary">Vola entre els patrons reals d’estrelles d’Orió, l’Óssa Major, Cassiopea i 86 més</string>

@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">عدد بقع السديم</string>
     <string name="settings_nebula_opacity">العتامة</string>
     <string name="settings_nebula_opacity_summary">مدى وضوح بقع السديم</string>
+    <string name="settings_nebula_drift">سرعة الانجراف</string>
+    <string name="settings_nebula_drift_summary">سرعة انجراف السديم من تلقاء نفسه</string>
     <string name="settings_nebula_movement">شدة الحركة</string>
-    <string name="settings_nebula_movement_summary">مدى حركة السديم واستجابته للإمالة والتمرير</string>
+    <string name="settings_nebula_movement_summary">مدى استجابة السديم للإمالة والتمرير</string>
     <string name="settings_group_constellations">الكوكبات</string>
     <string name="settings_constellations_enable">إظهار الكوكبات</string>
     <string name="settings_constellations_enable_summary">حلّق عبر الأنماط النجمية الحقيقية لكوكبات الجبار والدب الأكبر ذات الكرسي و86 كوكبة أخرى</string>

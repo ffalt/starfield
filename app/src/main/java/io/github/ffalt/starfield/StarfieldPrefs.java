@@ -66,6 +66,7 @@ public class StarfieldPrefs {
     public static final String SHARED_PREFS_NEBULA_COLOR = "nebula_color";
     public static final String SHARED_PREFS_NEBULA_COUNT = "nebula_count";
     public static final String SHARED_PREFS_NEBULA_OPACITY = "nebula_opacity";
+    public static final String SHARED_PREFS_NEBULA_DRIFT = "nebula_drift";
     public static final String SHARED_PREFS_NEBULA_MOVEMENT = "nebula_movement";
 
     private StarfieldPrefs() {

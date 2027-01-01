@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Líon spotaí na réaltnéile</string>
     <string name="settings_nebula_opacity">Teimhneacht</string>
     <string name="settings_nebula_opacity_summary">Cé chomh soiléir is atá spotaí na réaltnéile</string>
+    <string name="settings_nebula_drift">Luas an tsrutha</string>
+    <string name="settings_nebula_drift_summary">Cé chomh tapa is a ghluaiseann an réaltnéal uaidh féin</string>
     <string name="settings_nebula_movement">Déine na gluaiseachta</string>
-    <string name="settings_nebula_movement_summary">Cé chomh láidir is a ghluaiseann an réaltnéal agus a imoibríonn sí do chlaonadh agus do shvaidhpeáil</string>
+    <string name="settings_nebula_movement_summary">Cé chomh láidir is a imoibríonn an réaltnéal do chlaonadh agus do shvaidhpeáil</string>
     <string name="settings_group_constellations">Réaltbhuíonta</string>
     <string name="settings_constellations_enable">Taispeáin réaltbhuíonta</string>
     <string name="settings_constellations_enable_summary">Taisteal trí fhíorphatrúin réaltaí Orion, Ursa Major, Cassiopeia agus 86 cinn eile</string>

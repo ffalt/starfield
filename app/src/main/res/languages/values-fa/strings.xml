@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">تعداد لکه‌های سحابی</string>
     <string name="settings_nebula_opacity">تیرگی</string>
     <string name="settings_nebula_opacity_summary">میزان وضوح لکه‌های سحابی</string>
+    <string name="settings_nebula_drift">سرعت رانش</string>
+    <string name="settings_nebula_drift_summary">سرعت حرکت خودبه‌خودی سحابی</string>
     <string name="settings_nebula_movement">شدت حرکت</string>
-    <string name="settings_nebula_movement_summary">میزان حرکت سحابی و واکنش آن به کج کردن و کشیدن صفحه</string>
+    <string name="settings_nebula_movement_summary">میزان واکنش سحابی به کج کردن و کشیدن صفحه</string>
     <string name="settings_group_constellations">صورت‌های فلکی</string>
     <string name="settings_constellations_enable">نمایش صورت‌های فلکی</string>
     <string name="settings_constellations_enable_summary">از میان الگوهای واقعی ستارگان جبار، دب اکبر، ذات‌الکرسی و ۸۶ صورت فلکی دیگر عبور کنید</string>

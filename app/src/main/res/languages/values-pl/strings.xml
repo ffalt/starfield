@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Liczba plam mgławicy</string>
     <string name="settings_nebula_opacity">Nieprzezroczystość</string>
     <string name="settings_nebula_opacity_summary">Widoczność plam mgławicy</string>
+    <string name="settings_nebula_drift">Prędkość dryfu</string>
+    <string name="settings_nebula_drift_summary">Jak szybko mgławica samoistnie dryfuje</string>
     <string name="settings_nebula_movement">Intensywność ruchu</string>
-    <string name="settings_nebula_movement_summary">Jak mocno mgławica porusza się i reaguje na przechylenie oraz przesuwanie</string>
+    <string name="settings_nebula_movement_summary">Jak mocno mgławica reaguje na przechylenie oraz przesuwanie</string>
     <string name="settings_group_constellations">Gwiazdozbiory</string>
     <string name="settings_constellations_enable">Pokaż gwiazdozbiory</string>
     <string name="settings_constellations_enable_summary">Przemierzaj prawdziwe układy gwiazd Oriona, Wielkiej Niedźwiedzicy, Kasjopei i 86 innych</string>

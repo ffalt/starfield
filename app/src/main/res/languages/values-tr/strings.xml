@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Bulutsu bulutlarının sayısı</string>
     <string name="settings_nebula_opacity">Opaklık</string>
     <string name="settings_nebula_opacity_summary">Bulutsu bulutlarının ne kadar görünür olduğu</string>
+    <string name="settings_nebula_drift">Sürüklenme hızı</string>
+    <string name="settings_nebula_drift_summary">Bulutsunun kendiliğinden ne kadar hızlı sürüklendiği</string>
     <string name="settings_nebula_movement">Hareket yoğunluğu</string>
-    <string name="settings_nebula_movement_summary">Bulutsunun ne kadar hareket ettiği ve eğme ya da kaydırmaya ne ölçüde tepki verdiği</string>
+    <string name="settings_nebula_movement_summary">Bulutsunun eğme ya da kaydırmaya ne ölçüde tepki verdiği</string>
     <string name="settings_group_constellations">Takımyıldızlar</string>
     <string name="settings_constellations_enable">Takımyıldızları göster</string>
     <string name="settings_constellations_enable_summary">Orion, Ursa Major, Cassiopeia ve 86 takımyıldızın daha gerçek yıldız desenlerinin içinden geçin</string>

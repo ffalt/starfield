@@ -274,6 +274,19 @@
             app:updatesContinuously="false" />
 
         <androidx.preference.SeekBarPreference
+            android:defaultValue="@integer/nebula_drift_default"
+            android:key="nebula_drift"
+            android:max="@integer/nebula_drift_max"
+            android:summary="@string/settings_nebula_drift_summary"
+            android:title="@string/settings_nebula_drift"
+            app:dependency="nebula_enabled"
+            app:iconSpaceReserved="false"
+            app:min="@integer/nebula_drift_min"
+            app:seekBarIncrement="@integer/nebula_drift_step"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false" />
+
+        <androidx.preference.SeekBarPreference
             android:defaultValue="@integer/nebula_movement_default"
             android:key="nebula_movement"
             android:max="@integer/nebula_movement_max"

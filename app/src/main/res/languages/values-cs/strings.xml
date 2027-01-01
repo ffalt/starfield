@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Počet skvrn mlhoviny</string>
     <string name="settings_nebula_opacity">Neprůhlednost</string>
     <string name="settings_nebula_opacity_summary">Jak viditelné jsou skvrny mlhoviny</string>
+    <string name="settings_nebula_drift">Rychlost unášení</string>
+    <string name="settings_nebula_drift_summary">Jak rychle se mlhovina sama pohybuje</string>
     <string name="settings_nebula_movement">Intenzita pohybu</string>
-    <string name="settings_nebula_movement_summary">Jak moc se mlhovina pohybuje a reaguje na náklon a přejetí</string>
+    <string name="settings_nebula_movement_summary">Jak moc mlhovina reaguje na náklon a přejetí</string>
     <string name="settings_group_constellations">Souhvězdí</string>
     <string name="settings_constellations_enable">Zobrazovat souhvězdí</string>
     <string name="settings_constellations_enable_summary">Proleťte skutečnými hvězdnými obrazci Orionu, Velké medvědice, Kasiopeji a 86 dalšími</string>

@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Antal tågepletter</string>
     <string name="settings_nebula_opacity">Uigennemsigtighed</string>
     <string name="settings_nebula_opacity_summary">Hvor synlige tågepletterne er</string>
+    <string name="settings_nebula_drift">Drivhastighed</string>
+    <string name="settings_nebula_drift_summary">Hvor hurtigt tågen driver af sig selv</string>
     <string name="settings_nebula_movement">Bevægelsesintensitet</string>
-    <string name="settings_nebula_movement_summary">Hvor meget tågen bevæger sig og reagerer på vipning og strygning</string>
+    <string name="settings_nebula_movement_summary">Hvor meget tågen reagerer på vipning og strygning</string>
     <string name="settings_group_constellations">Stjernebilleder</string>
     <string name="settings_constellations_enable">Vis stjernebilleder</string>
     <string name="settings_constellations_enable_summary">Flyv gennem de virkelige stjernemønstre i Orion, Store Bjørn, Cassiopeia og 86 andre</string>

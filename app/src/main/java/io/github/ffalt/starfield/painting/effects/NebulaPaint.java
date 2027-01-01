@@ -148,7 +148,8 @@ public class NebulaPaint {
         float h = opts.height;
         float hW = opts.hW;
         float hH = opts.hH;
-        float warpK = WARP_SPEED * speedModifier * ts;
+        float drift = opts.nebulaDrift * 0.01f * ts;
+        float warpK = WARP_SPEED * speedModifier * drift;
         ThreadLocalRandom rng = ThreadLocalRandom.current();
         for (int i = 0; i < n; i++) {
             if (srd[i] > 0f) {
@@ -159,8 +160,8 @@ public class NebulaPaint {
                 }
                 continue;
             }
-            sx[i] += (sx[i] - hW) * warpK + svx[i] * ts;
-            sy[i] += (sy[i] - hH) * warpK + svy[i] * ts;
+            sx[i] += (sx[i] - hW) * warpK + svx[i] * drift;
+            sy[i] += (sy[i] - hH) * warpK + svy[i] * drift;
             if (sa[i] * sif[i] < 1f) {
                 sa[i] += ts;
             }

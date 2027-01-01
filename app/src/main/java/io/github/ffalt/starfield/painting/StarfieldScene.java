@@ -331,6 +331,10 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
             opts.nebulaOpacity = nebulaOpacity;
             update = true;
         }
+        int nebulaDrift = prefs.getInt(StarfieldPrefs.SHARED_PREFS_NEBULA_DRIFT, res.getInteger(R.integer.nebula_drift_default));
+        if (nebulaDrift != opts.nebulaDrift) {
+            opts.nebulaDrift = nebulaDrift;
+        }
         int nebulaMovement = prefs.getInt(StarfieldPrefs.SHARED_PREFS_NEBULA_MOVEMENT, res.getInteger(R.integer.nebula_movement_default));
         if (nebulaMovement != opts.nebulaMovement) {
             opts.nebulaMovement = nebulaMovement;

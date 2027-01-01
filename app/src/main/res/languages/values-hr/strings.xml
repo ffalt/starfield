@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Broj mrlja maglice</string>
     <string name="settings_nebula_opacity">Neprozirnost</string>
     <string name="settings_nebula_opacity_summary">Vidljivost mrlja maglice</string>
+    <string name="settings_nebula_drift">Brzina plutanja</string>
+    <string name="settings_nebula_drift_summary">Koliko brzo maglica sama pluta</string>
     <string name="settings_nebula_movement">Intenzitet kretanja</string>
-    <string name="settings_nebula_movement_summary">Koliko se maglica kreće i reagira na naginjanje i povlačenje</string>
+    <string name="settings_nebula_movement_summary">Koliko maglica reagira na naginjanje i povlačenje</string>
     <string name="settings_group_constellations">Zviježđa</string>
     <string name="settings_constellations_enable">Prikaži zviježđa</string>
     <string name="settings_constellations_enable_summary">Proleti kroz stvarne zvjezdane uzorke Oriona, Velikog medvjeda, Kasiopeje i još 86 zviježđa</string>

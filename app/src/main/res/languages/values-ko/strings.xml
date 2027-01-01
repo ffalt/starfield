@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">성운 구름의 개수</string>
     <string name="settings_nebula_opacity">불투명도</string>
     <string name="settings_nebula_opacity_summary">성운 구름이 보이는 정도</string>
+    <string name="settings_nebula_drift">표류 속도</string>
+    <string name="settings_nebula_drift_summary">성운이 스스로 떠다니는 속도</string>
     <string name="settings_nebula_movement">움직임 강도</string>
-    <string name="settings_nebula_movement_summary">성운이 움직이고 기울기와 화면 넘김에 반응하는 정도</string>
+    <string name="settings_nebula_movement_summary">성운이 기울기와 화면 넘김에 반응하는 정도</string>
     <string name="settings_group_constellations">별자리</string>
     <string name="settings_constellations_enable">별자리 표시</string>
     <string name="settings_constellations_enable_summary">오리온자리, 큰곰자리, 카시오페이아자리 등 실제 별자리 89개를 지나갑니다</string>

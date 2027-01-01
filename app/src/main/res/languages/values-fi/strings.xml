@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Sumuläiskien määrä</string>
     <string name="settings_nebula_opacity">Peittävyys</string>
     <string name="settings_nebula_opacity_summary">Sumuläiskien näkyvyys</string>
+    <string name="settings_nebula_drift">Ajelehtimisnopeus</string>
+    <string name="settings_nebula_drift_summary">Kuinka nopeasti sumu ajelehtii itsestään</string>
     <string name="settings_nebula_movement">Liikkeen voimakkuus</string>
-    <string name="settings_nebula_movement_summary">Kuinka paljon sumu liikkuu ja reagoi kallistukseen ja pyyhkäisyyn</string>
+    <string name="settings_nebula_movement_summary">Kuinka paljon sumu reagoi kallistukseen ja pyyhkäisyyn</string>
     <string name="settings_group_constellations">Tähtikuviot</string>
     <string name="settings_constellations_enable">Näytä tähtikuviot</string>
     <string name="settings_constellations_enable_summary">Lennä Orionin, Ison karhun, Kassiopeian ja 86 muun todellisen tähtikuvion läpi</string>

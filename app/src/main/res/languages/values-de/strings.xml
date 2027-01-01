@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Anzahl der Nebelflecken</string>
     <string name="settings_nebula_opacity">Deckkraft</string>
     <string name="settings_nebula_opacity_summary">Wie sichtbar die Nebel sind</string>
+    <string name="settings_nebula_drift">Driftgeschwindigkeit</string>
+    <string name="settings_nebula_drift_summary">Wie schnell der Nebel von selbst treibt</string>
     <string name="settings_nebula_movement">Bewegungsintensität</string>
-    <string name="settings_nebula_movement_summary">Wie stark der Nebel sich bewegt und auf Neigung und Wischen reagiert</string>
+    <string name="settings_nebula_movement_summary">Wie stark der Nebel auf Neigung und Wischen reagiert</string>
     <string name="settings_group_constellations">Sternbilder</string>
     <string name="settings_constellations_enable">Sternbilder anzeigen</string>
     <string name="settings_constellations_enable_summary">Durch die echten Sternmuster von Orion, Ursa Major, Cassiopeia und 86 weiteren fliegen</string>

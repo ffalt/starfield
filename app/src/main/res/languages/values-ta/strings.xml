@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">நெபுலா புள்ளிகளின் எண்ணிக்கை</string>
     <string name="settings_nebula_opacity">ஒளிபுகாமை</string>
     <string name="settings_nebula_opacity_summary">நெபுலா புள்ளிகள் எவ்வளவு தெளிவாகத் தெரிகின்றன</string>
+    <string name="settings_nebula_drift">மிதக்கும் வேகம்</string>
+    <string name="settings_nebula_drift_summary">நெபுலா தானாக எவ்வளவு வேகமாக மிதக்கிறது</string>
     <string name="settings_nebula_movement">இயக்கத் தீவிரம்</string>
-    <string name="settings_nebula_movement_summary">நெபுலா எவ்வளவு நகர்கிறது, சாய்வுக்கும் ஸ்வைப்புக்கும் எவ்வாறு எதிர்வினையாற்றுகிறது</string>
+    <string name="settings_nebula_movement_summary">நெபுலா சாய்வுக்கும் ஸ்வைப்புக்கும் எவ்வளவு எதிர்வினையாற்றுகிறது</string>
     <string name="settings_group_constellations">விண்மீன் கூட்டங்கள்</string>
     <string name="settings_constellations_enable">விண்மீன் கூட்டங்களைக் காட்டு</string>
     <string name="settings_constellations_enable_summary">ஓரியன், உர்சா மேஜர், காசியோபியா மற்றும் மேலும் 86 உண்மையான நட்சத்திர வடிவங்களைக் கடந்து செல்லுங்கள்</string>

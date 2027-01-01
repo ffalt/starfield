@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Кількість плям туманності</string>
     <string name="settings_nebula_opacity">Непрозорість</string>
     <string name="settings_nebula_opacity_summary">Наскільки помітні плями туманності</string>
+    <string name="settings_nebula_drift">Швидкість дрейфу</string>
+    <string name="settings_nebula_drift_summary">Наскільки швидко туманність дрейфує сама собою</string>
     <string name="settings_nebula_movement">Інтенсивність руху</string>
-    <string name="settings_nebula_movement_summary">Наскільки сильно туманність рухається та реагує на нахил і гортання</string>
+    <string name="settings_nebula_movement_summary">Наскільки сильно туманність реагує на нахил і гортання</string>
     <string name="settings_group_constellations">Сузір’я</string>
     <string name="settings_constellations_enable">Показувати сузір’я</string>
     <string name="settings_constellations_enable_summary">Політ крізь справжні зоряні візерунки Оріона, Великої Ведмедиці, Кассіопеї та ще 86 сузір’їв</string>

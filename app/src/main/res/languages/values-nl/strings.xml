@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Aantal nevelvlekken</string>
     <string name="settings_nebula_opacity">Dekking</string>
     <string name="settings_nebula_opacity_summary">Hoe zichtbaar de nevelvlekken zijn</string>
+    <string name="settings_nebula_drift">Drijfsnelheid</string>
+    <string name="settings_nebula_drift_summary">Hoe snel de nevel uit zichzelf drijft</string>
     <string name="settings_nebula_movement">Bewegingsintensiteit</string>
-    <string name="settings_nebula_movement_summary">Hoe sterk de nevel beweegt en reageert op kantelen en vegen</string>
+    <string name="settings_nebula_movement_summary">Hoe sterk de nevel reageert op kantelen en vegen</string>
     <string name="settings_group_constellations">Sterrenbeelden</string>
     <string name="settings_constellations_enable">Sterrenbeelden tonen</string>
     <string name="settings_constellations_enable_summary">Vlieg door de echte sterrenpatronen van Orion, Ursa Major, Cassiopeia en nog 86 andere</string>

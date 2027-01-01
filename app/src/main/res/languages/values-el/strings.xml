@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Πλήθος κηλίδων νεφελώματος</string>
     <string name="settings_nebula_opacity">Αδιαφάνεια</string>
     <string name="settings_nebula_opacity_summary">Πόσο ορατές είναι οι κηλίδες του νεφελώματος</string>
+    <string name="settings_nebula_drift">Ταχύτητα μετατόπισης</string>
+    <string name="settings_nebula_drift_summary">Πόσο γρήγορα μετακινείται το νεφέλωμα από μόνο του</string>
     <string name="settings_nebula_movement">Ένταση κίνησης</string>
-    <string name="settings_nebula_movement_summary">Πόσο κινείται το νεφέλωμα και αντιδρά στην κλίση και τη σάρωση</string>
+    <string name="settings_nebula_movement_summary">Πόσο αντιδρά το νεφέλωμα στην κλίση και τη σάρωση</string>
     <string name="settings_group_constellations">Αστερισμοί</string>
     <string name="settings_constellations_enable">Εμφάνιση αστερισμών</string>
     <string name="settings_constellations_enable_summary">Περιηγηθείτε στα πραγματικά αστρικά μοτίβα του Ωρίωνα, της Μεγάλης Άρκτου, της Κασσιόπης και 86 ακόμη</string>

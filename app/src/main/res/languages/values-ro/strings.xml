@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Numărul petelor de nebuloasă</string>
     <string name="settings_nebula_opacity">Opacitate</string>
     <string name="settings_nebula_opacity_summary">Cât de vizibile sunt petele de nebuloasă</string>
+    <string name="settings_nebula_drift">Viteza de derivă</string>
+    <string name="settings_nebula_drift_summary">Cât de repede plutește nebuloasa de la sine</string>
     <string name="settings_nebula_movement">Intensitatea mișcării</string>
-    <string name="settings_nebula_movement_summary">Cât de mult se mișcă nebuloasa și reacționează la înclinare și glisare</string>
+    <string name="settings_nebula_movement_summary">Cât de mult reacționează nebuloasa la înclinare și glisare</string>
     <string name="settings_group_constellations">Constelații</string>
     <string name="settings_constellations_enable">Afișează constelațiile</string>
     <string name="settings_constellations_enable_summary">Zboară prin modelele reale de stele ale Orionului, Ursei Mari, Cassiopeei și încă 86 de constelații</string>

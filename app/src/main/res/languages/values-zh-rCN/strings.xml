@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">星云云团的数量</string>
     <string name="settings_nebula_opacity">不透明度</string>
     <string name="settings_nebula_opacity_summary">星云云团的可见程度</string>
+    <string name="settings_nebula_drift">漂移速度</string>
+    <string name="settings_nebula_drift_summary">星云自行漂移的速度</string>
     <string name="settings_nebula_movement">移动强度</string>
-    <string name="settings_nebula_movement_summary">星云的移动幅度以及对倾斜和滑动的响应程度</string>
+    <string name="settings_nebula_movement_summary">星云对倾斜和滑动的响应程度</string>
     <string name="settings_group_constellations">星座</string>
     <string name="settings_constellations_enable">显示星座</string>
     <string name="settings_constellations_enable_summary">穿越猎户座、大熊座、仙后座等 89 个真实星座图案</string>

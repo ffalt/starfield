@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">星雲の雲の数</string>
     <string name="settings_nebula_opacity">不透明度</string>
     <string name="settings_nebula_opacity_summary">星雲の雲の見えやすさ</string>
+    <string name="settings_nebula_drift">漂う速さ</string>
+    <string name="settings_nebula_drift_summary">星雲が自然に漂う速さ</string>
     <string name="settings_nebula_movement">動きの強さ</string>
-    <string name="settings_nebula_movement_summary">星雲の動きや、端末の傾きとスワイプへの反応の強さ</string>
+    <string name="settings_nebula_movement_summary">端末の傾きとスワイプに対する星雲の反応の強さ</string>
     <string name="settings_group_constellations">星座</string>
     <string name="settings_constellations_enable">星座を表示</string>
     <string name="settings_constellations_enable_summary">オリオン座、おおぐま座、カシオペヤ座など、実在する89の星座を通り抜けます</string>

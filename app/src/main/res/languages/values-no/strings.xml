@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Antall tåkeflekker</string>
     <string name="settings_nebula_opacity">Ugjennomsiktighet</string>
     <string name="settings_nebula_opacity_summary">Hvor synlige tåkeflekkene er</string>
+    <string name="settings_nebula_drift">Drivhastighet</string>
+    <string name="settings_nebula_drift_summary">Hvor raskt tåken driver av seg selv</string>
     <string name="settings_nebula_movement">Bevegelsesintensitet</string>
-    <string name="settings_nebula_movement_summary">Hvor mye tåken beveger seg og reagerer på vipping og sveiping</string>
+    <string name="settings_nebula_movement_summary">Hvor mye tåken reagerer på vipping og sveiping</string>
     <string name="settings_group_constellations">Stjernebilder</string>
     <string name="settings_constellations_enable">Vis stjernebilder</string>
     <string name="settings_constellations_enable_summary">Fly gjennom de ekte stjernemønstrene til Orion, Ursa Major, Cassiopeia og 86 til</string>

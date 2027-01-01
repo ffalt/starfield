@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Број мрља маглине</string>
     <string name="settings_nebula_opacity">Непрозирност</string>
     <string name="settings_nebula_opacity_summary">Колико су видљиве мрље маглине</string>
+    <string name="settings_nebula_drift">Брзина плутања</string>
+    <string name="settings_nebula_drift_summary">Колико брзо маглина сама плута</string>
     <string name="settings_nebula_movement">Интензитет кретања</string>
-    <string name="settings_nebula_movement_summary">Колико се маглина креће и реагује на нагињање и превлачење</string>
+    <string name="settings_nebula_movement_summary">Колико маглина реагује на нагињање и превлачење</string>
     <string name="settings_group_constellations">Сазвежђа</string>
     <string name="settings_constellations_enable">Прикажи сазвежђа</string>
     <string name="settings_constellations_enable_summary">Пролети кроз стварне звездане обрасце Ориона, Великог медведа, Касиопеје и још 86 сазвежђа</string>

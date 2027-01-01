@@ -82,8 +82,10 @@
     <string name="settings_nebula_count_summary">Idadi ya madoa ya nebula</string>
     <string name="settings_nebula_opacity">Kutopitisha mwanga</string>
     <string name="settings_nebula_opacity_summary">Kiwango cha kuonekana kwa madoa ya nebula</string>
+    <string name="settings_nebula_drift">Kasi ya kuelea</string>
+    <string name="settings_nebula_drift_summary">Kasi ya nebula kuelea yenyewe</string>
     <string name="settings_nebula_movement">Ukali wa mwendo</string>
-    <string name="settings_nebula_movement_summary">Kiwango cha mwendo wa nebula na jinsi inavyoitikia kuinamisha na kutelezesha</string>
+    <string name="settings_nebula_movement_summary">Kiwango ambacho nebula huitikia kuinamisha na kutelezesha</string>
     <string name="settings_group_constellations">Makundi ya nyota</string>
     <string name="settings_constellations_enable">Onyesha makundi ya nyota</string>
     <string name="settings_constellations_enable_summary">Pita kwenye mifumo halisi ya nyota ya Orion, Ursa Major, Cassiopeia na mingine 86</string>

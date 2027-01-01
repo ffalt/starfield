@@ -81,8 +81,10 @@
     <string name="settings_nebula_count_summary">Number of nebula blobs</string>
     <string name="settings_nebula_opacity">Opacity</string>
     <string name="settings_nebula_opacity_summary">How visible the nebula blobs are</string>
+    <string name="settings_nebula_drift">Drift speed</string>
+    <string name="settings_nebula_drift_summary">How fast the nebula drifts on its own</string>
     <string name="settings_nebula_movement">Movement intensity</string>
-    <string name="settings_nebula_movement_summary">How strongly the nebula moves and reacts to tilt and swipe</string>
+    <string name="settings_nebula_movement_summary">How strongly the nebula reacts to tilt and swipe</string>
     <string name="settings_group_constellations">Constellations</string>
     <string name="settings_constellations_enable">Enable constellations</string>
     <string name="settings_constellations_enable_summary">Fly through the real star patterns of Orion, Ursa Major, Cassiopeia and 86 more</string>

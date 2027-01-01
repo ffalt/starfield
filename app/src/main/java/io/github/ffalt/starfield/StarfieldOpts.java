@@ -76,6 +76,7 @@ public class StarfieldOpts {
     public int nebulaColor;
     public int nebulaCount;
     public int nebulaOpacity;
+    public int nebulaDrift;
     public int nebulaMovement;
     public int fps;
     public long frameIntervalNanos = Math.round(NANOS_PER_SECOND / REFERENCE_FPS);
