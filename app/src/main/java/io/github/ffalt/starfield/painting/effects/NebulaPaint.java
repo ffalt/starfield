@@ -105,8 +105,8 @@ public class NebulaPaint {
 
     public void move() {
         float ts = opts.timeScale;
-        float smoothing = SMOOTHING * ts;
         if (opts.followScreen) {
+            float smoothing = SMOOTHING * ts * opts.followScreenSpeed * 0.01f;
             float dx = offsetTX - offsetX;
             if (dx > SMOOTHING || dx < -SMOOTHING) {
                 offsetX += dx * smoothing;
@@ -121,6 +121,7 @@ public class NebulaPaint {
             }
         }
         if (opts.followSensor) {
+            float smoothing = SMOOTHING * ts * opts.followSensorSpeed * 0.01f;
             float tx = tiltTargetX - tiltOffsetX;
             if (tx > SMOOTHING || tx < -SMOOTHING) {
                 tiltOffsetX += tx * smoothing;

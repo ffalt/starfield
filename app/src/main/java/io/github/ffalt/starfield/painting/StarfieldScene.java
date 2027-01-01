@@ -195,6 +195,10 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
         if (followScreenIntensity != opts.followScreenIntensity) {
             opts.followScreenIntensity = followScreenIntensity;
         }
+        int followScreenSpeed = prefs.getInt(StarfieldPrefs.SHARED_PREFS_FOLLOW_SCREEN_SPEED, res.getInteger(R.integer.follow_screen_speed_default));
+        if (followScreenSpeed != opts.followScreenSpeed) {
+            opts.followScreenSpeed = followScreenSpeed;
+        }
         boolean followSensor = prefs.getBoolean(StarfieldPrefs.SHARED_PREFS_FOLLOW_SENSOR, res.getBoolean(R.bool.follow_sensor_default));
         if (followSensor != opts.followSensor) {
             opts.followSensor = followSensor;
@@ -204,6 +208,10 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
         int followSensorIntensity = prefs.getInt(StarfieldPrefs.SHARED_PREFS_FOLLOW_SENSOR_INTENSITY, res.getInteger(R.integer.follow_sensor_intensity_default));
         if (followSensorIntensity != opts.followSensorIntensity) {
             opts.followSensorIntensity = followSensorIntensity;
+        }
+        int followSensorSpeed = prefs.getInt(StarfieldPrefs.SHARED_PREFS_FOLLOW_SENSOR_SPEED, res.getInteger(R.integer.follow_sensor_speed_default));
+        if (followSensorSpeed != opts.followSensorSpeed) {
+            opts.followSensorSpeed = followSensorSpeed;
         }
         boolean followRestore = prefs.getBoolean(StarfieldPrefs.SHARED_PREFS_FOLLOW_RESTORE, res.getBoolean(R.bool.follow_restore_default));
         if (followRestore != opts.followRestore) {

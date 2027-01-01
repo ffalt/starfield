@@ -57,9 +57,11 @@ public class StarfieldOpts {
     public int meteorColorEnd;
     public boolean followScreen;
     public int followScreenIntensity;
+    public int followScreenSpeed;
     public boolean followRestore;
     public boolean followSensor;
     public int followSensorIntensity;
+    public int followSensorSpeed;
     public boolean trails;
     public int trailIntensity;
     public boolean circle;

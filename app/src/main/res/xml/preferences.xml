@@ -23,7 +23,6 @@
             android:defaultValue="@integer/min_v_default"
             android:key="min_v"
             android:max="@integer/min_v_max"
-            android:summary="@string/settings_min_speed_summary"
             android:title="@string/settings_min_speed"
             app:iconSpaceReserved="false"
             app:min="@integer/min_v_min"
@@ -34,7 +33,6 @@
             android:defaultValue="@integer/max_v_default"
             android:key="max_v"
             android:max="@integer/max_v_max"
-            android:summary="@string/settings_max_speed_summary"
             android:title="@string/settings_max_speed"
             app:iconSpaceReserved="false"
             app:min="@integer/max_v_min"
@@ -51,7 +49,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/star_color_default"
             android:key="star_color"
-            android:summary="@string/settings_star_color_summary"
             android:title="@string/settings_star_color"
             app:cpv_colorPresets="@array/star_color_presets"
             app:cpv_dialogType="preset"
@@ -61,7 +58,6 @@
             android:defaultValue="@integer/star_size_default"
             android:key="star_size"
             android:max="@integer/star_size_max"
-            android:summary="@string/settings_star_size_summary"
             android:title="@string/settings_star_size"
             app:iconSpaceReserved="false"
             app:min="@integer/star_size_min"
@@ -94,7 +90,7 @@
             android:key="trail_intensity"
             android:max="@integer/trail_intensity_max"
             android:summary="@string/settings_trail_intensity_summary"
-            android:title="@string/settings_trail_intensity"
+            android:title="@string/settings_intensity"
             app:dependency="star_trail"
             app:iconSpaceReserved="false"
             app:min="@integer/trail_intensity_min"
@@ -105,7 +101,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/trail_color_start_default"
             android:key="trail_color_start"
-            android:summary="@string/settings_trail_color_start_summary"
             android:title="@string/settings_trail_color_start"
             app:cpv_colorPresets="@array/trail_inner_color_presets"
             app:cpv_dialogType="preset"
@@ -115,7 +110,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/trail_color_end_default"
             android:key="trail_color_end"
-            android:summary="@string/settings_trail_color_end_summary"
             android:title="@string/settings_trail_color_end"
             app:cpv_colorPresets="@array/trail_outer_color_presets"
             app:cpv_dialogType="preset"
@@ -145,7 +139,7 @@
             app:seekBarIncrement="@integer/meteor_spawn_probability_step"
             app:showSeekBarValue="true"
             app:dependency="meteors_enabled"
-            app:title="@string/settings_meteor_spawn_probability"
+            app:title="@string/settings_frequency"
             app:updatesContinuously="false" />
 
         <androidx.preference.SeekBarPreference
@@ -153,7 +147,7 @@
             android:key="meteor_speed"
             android:max="@integer/meteor_speed_max"
             android:summary="@string/settings_meteor_speed_summary"
-            android:title="@string/settings_meteor_speed"
+            android:title="@string/settings_speed"
             app:dependency="meteors_enabled"
             app:iconSpaceReserved="false"
             app:min="@integer/meteor_speed_min"
@@ -164,7 +158,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/meteor_color_start_default"
             android:key="meteor_color_start"
-            android:summary="@string/settings_meteor_color_start_summary"
             android:title="@string/settings_meteor_color_start"
             app:cpv_colorPresets="@array/meteor_head_color_presets"
             app:cpv_dialogType="preset"
@@ -174,7 +167,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/meteor_color_end_default"
             android:key="meteor_color_end"
-            android:summary="@string/settings_meteor_color_end_summary"
             android:title="@string/settings_meteor_color_end"
             app:cpv_colorPresets="@array/meteor_tail_color_presets"
             app:cpv_dialogType="preset"
@@ -200,7 +192,7 @@
             android:key="constellations_frequency"
             android:max="@integer/constellations_frequency_max"
             android:summary="@string/settings_constellations_frequency_summary"
-            android:title="@string/settings_constellations_frequency"
+            android:title="@string/settings_frequency"
             app:dependency="constellations_enabled"
             app:iconSpaceReserved="false"
             app:min="@integer/constellations_frequency_min"
@@ -254,7 +246,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/nebula_color_default"
             android:key="nebula_color"
-            android:summary="@string/settings_nebula_color_summary"
             android:title="@string/settings_nebula_color"
             app:cpv_colorPresets="@array/nebula_color_presets"
             app:cpv_dialogType="preset"
@@ -328,11 +319,23 @@
             android:defaultValue="@integer/follow_screen_intensity_default"
             android:key="follow_screen_intensity"
             android:max="@integer/follow_screen_intensity_max"
-            android:summary="@string/settings_follow_screen_intensity_summary"
-            android:title="@string/settings_follow_screen_intensity"
+            android:title="@string/settings_intensity"
             app:dependency="follow_screen"
             app:iconSpaceReserved="false"
             app:min="@integer/follow_screen_intensity_min"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false" />
+
+        <androidx.preference.SeekBarPreference
+            android:defaultValue="@integer/follow_screen_speed_default"
+            android:key="follow_screen_speed"
+            android:max="@integer/follow_screen_speed_max"
+            android:summary="@string/settings_follow_screen_speed_summary"
+            android:title="@string/settings_speed"
+            app:dependency="follow_screen"
+            app:iconSpaceReserved="false"
+            app:min="@integer/follow_screen_speed_min"
+            app:seekBarIncrement="@integer/follow_screen_speed_step"
             app:showSeekBarValue="true"
             app:updatesContinuously="false" />
 
@@ -362,11 +365,23 @@
             android:defaultValue="@integer/follow_sensor_intensity_default"
             android:key="follow_sensor_intensity"
             android:max="@integer/follow_sensor_intensity_max"
-            android:summary="@string/settings_follow_sensor_intensity_summary"
-            android:title="@string/settings_follow_sensor_intensity"
+            android:title="@string/settings_intensity"
             app:dependency="follow_sensor"
             app:iconSpaceReserved="false"
             app:min="@integer/follow_sensor_intensity_min"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false" />
+
+        <androidx.preference.SeekBarPreference
+            android:defaultValue="@integer/follow_sensor_speed_default"
+            android:key="follow_sensor_speed"
+            android:max="@integer/follow_sensor_speed_max"
+            android:summary="@string/settings_follow_sensor_speed_summary"
+            android:title="@string/settings_speed"
+            app:dependency="follow_sensor"
+            app:iconSpaceReserved="false"
+            app:min="@integer/follow_sensor_speed_min"
+            app:seekBarIncrement="@integer/follow_sensor_speed_step"
             app:showSeekBarValue="true"
             app:updatesContinuously="false" />
 
@@ -387,7 +402,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/bg_color_default"
             android:key="bg_color"
-            android:summary="@string/settings_bg_color_summary"
             android:title="@string/settings_bg_color"
             app:cpv_colorPresets="@array/bg_gradient_color_presets"
             app:cpv_dialogType="preset"
@@ -403,7 +417,6 @@
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/bg_gradient_inner_color_default"
             android:key="bg_gradient_inner_color"
-            android:summary="@string/settings_bg_gradient_inner_color_summary"
             android:title="@string/settings_bg_gradient_inner_color"
             app:cpv_colorPresets="@array/bg_gradient_color_presets"
             app:cpv_dialogType="preset"

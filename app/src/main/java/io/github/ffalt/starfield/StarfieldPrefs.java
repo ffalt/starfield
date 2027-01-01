@@ -39,9 +39,11 @@ public class StarfieldPrefs {
     public static final String SHARED_PREFS_STAR_CIRCLE = "star_circle";
     public static final String SHARED_PREFS_FOLLOW_SCREEN = "follow_screen";
     public static final String SHARED_PREFS_FOLLOW_SCREEN_INTENSITY = "follow_screen_intensity";
+    public static final String SHARED_PREFS_FOLLOW_SCREEN_SPEED = "follow_screen_speed";
     public static final String SHARED_PREFS_FOLLOW_RESTORE = "follow_restore";
     public static final String SHARED_PREFS_FOLLOW_SENSOR = "follow_sensor";
     public static final String SHARED_PREFS_FOLLOW_SENSOR_INTENSITY = "follow_sensor_intensity";
+    public static final String SHARED_PREFS_FOLLOW_SENSOR_SPEED = "follow_sensor_speed";
     public static final String SHARED_PREFS_STAR_SIZE = "star_size";
     public static final String SHARED_PREFS_DEPTH = "depth";
     public static final String SHARED_PREFS_STAR_COLOR = "star_color";

@@ -34,6 +34,14 @@
     <integer name="follow_screen_intensity_max">100</integer>
     <integer name="follow_screen_intensity_min">1</integer>
     <integer name="follow_screen_intensity_default">10</integer>
+    <integer name="follow_sensor_speed_default">100</integer>
+    <integer name="follow_sensor_speed_min">50</integer>
+    <integer name="follow_sensor_speed_max">500</integer>
+    <integer name="follow_sensor_speed_step">10</integer>
+    <integer name="follow_screen_speed_default">100</integer>
+    <integer name="follow_screen_speed_min">50</integer>
+    <integer name="follow_screen_speed_max">500</integer>
+    <integer name="follow_screen_speed_step">10</integer>
     <bool name="star_round_default">true</bool>
     <bool name="star_trail_default">true</bool>
     <integer name="trail_intensity_default">100</integer>
