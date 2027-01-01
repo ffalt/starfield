@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Dessiner les étoiles de la constellation plus grandes que celles du champ environnant pour faire ressortir le motif</string>
     <string name="settings_constellations_lines">Lignes de liaison</string>
     <string name="settings_constellations_lines_summary">Dessiner les lignes classiques reliant les étoiles d’une constellation</string>
+    <string name="settings_constellations_lines_opacity">Opacité des lignes</string>
+    <string name="settings_constellations_lines_opacity_summary">Visibilité des lignes de liaison</string>
 </resources>

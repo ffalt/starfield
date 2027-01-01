@@ -71,6 +71,7 @@ public class StarfieldOpts {
     public int constellationsFrequency;
     public boolean constellationsLarge;
     public boolean constellationsLines;
+    public int constellationsLinesOpacity;
     public boolean nebulaEnabled;
     public int nebulaColor;
     public int nebulaCount;

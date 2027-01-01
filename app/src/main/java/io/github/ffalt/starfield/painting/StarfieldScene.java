@@ -307,6 +307,10 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
         if (constellationsLines != opts.constellationsLines) {
             opts.constellationsLines = constellationsLines;
         }
+        int constellationsLinesOpacity = prefs.getInt(StarfieldPrefs.SHARED_PREFS_CONSTELLATIONS_LINES_OPACITY, res.getInteger(R.integer.constellations_lines_opacity_default));
+        if (constellationsLinesOpacity != opts.constellationsLinesOpacity) {
+            opts.constellationsLinesOpacity = constellationsLinesOpacity;
+        }
         boolean nebulaEnabled = prefs.getBoolean(StarfieldPrefs.SHARED_PREFS_NEBULA_ENABLED, res.getBoolean(R.bool.nebula_enabled_default));
         if (nebulaEnabled != opts.nebulaEnabled) {
             opts.nebulaEnabled = nebulaEnabled;

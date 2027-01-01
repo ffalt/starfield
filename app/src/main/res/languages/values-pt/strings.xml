@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Desenhar as estrelas da constelação maiores do que as estrelas ao redor para destacar o padrão</string>
     <string name="settings_constellations_lines">Linhas de ligação</string>
     <string name="settings_constellations_lines_summary">Desenhar as linhas clássicas que ligam as estrelas de uma constelação</string>
+    <string name="settings_constellations_lines_opacity">Opacidade das linhas</string>
+    <string name="settings_constellations_lines_opacity_summary">Visibilidade das linhas de ligação</string>
 </resources>

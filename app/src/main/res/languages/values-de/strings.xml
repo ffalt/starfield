@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Sterne eines Sternbilds größer als das umgebende Sternenfeld zeichnen, damit das Muster hervorsticht</string>
     <string name="settings_constellations_lines">Verbindungslinien</string>
     <string name="settings_constellations_lines_summary">Die klassischen Strichfiguren zwischen den Sternen eines Sternbilds zeichnen</string>
+    <string name="settings_constellations_lines_opacity">Deckkraft der Linien</string>
+    <string name="settings_constellations_lines_opacity_summary">Wie sichtbar die Verbindungslinien sind</string>
 </resources>

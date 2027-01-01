@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">将星座中的星星绘制得比周围星星更大，以突出星座图案</string>
     <string name="settings_constellations_lines">连接线</string>
     <string name="settings_constellations_lines_summary">绘制连接星座中各颗星星的经典线条</string>
+    <string name="settings_constellations_lines_opacity">线条不透明度</string>
+    <string name="settings_constellations_lines_opacity_summary">连接线的可见程度</string>
 </resources>

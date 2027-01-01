@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Desenin öne çıkması için takımyıldız yıldızlarını çevredeki yıldız alanından daha büyük çiz</string>
     <string name="settings_constellations_lines">Birleştirme çizgileri</string>
     <string name="settings_constellations_lines_summary">Takımyıldız yıldızları arasındaki klasik çizgileri çiz</string>
+    <string name="settings_constellations_lines_opacity">Çizgi opaklığı</string>
+    <string name="settings_constellations_lines_opacity_summary">Birleştirme çizgilerinin ne kadar görünür olduğu</string>
 </resources>

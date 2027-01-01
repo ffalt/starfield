@@ -49,6 +49,10 @@
     <bool name="constellations_enabled_default">false</bool>
     <bool name="constellations_large_default">true</bool>
     <bool name="constellations_lines_default">true</bool>
+    <integer name="constellations_lines_opacity_default">35</integer>
+    <integer name="constellations_lines_opacity_min">5</integer>
+    <integer name="constellations_lines_opacity_max">100</integer>
+    <integer name="constellations_lines_opacity_step">5</integer>
     <integer name="constellations_frequency_default">100</integer>
     <integer name="constellations_frequency_min">10</integer>
     <integer name="constellations_frequency_max">200</integer>

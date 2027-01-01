@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Рисовать звёзды созвездия крупнее окружающего звёздного поля, чтобы узор выделялся</string>
     <string name="settings_constellations_lines">Соединительные линии</string>
     <string name="settings_constellations_lines_summary">Рисовать классические линии между звёздами созвездия</string>
+    <string name="settings_constellations_lines_opacity">Непрозрачность линий</string>
+    <string name="settings_constellations_lines_opacity_summary">Насколько видимы соединительные линии</string>
 </resources>

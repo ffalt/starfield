@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">星座の星を周囲の星より大きく描き、星座の形を目立たせます</string>
     <string name="settings_constellations_lines">連結線</string>
     <string name="settings_constellations_lines_summary">星座の星々を結ぶ伝統的な線を描きます</string>
+    <string name="settings_constellations_lines_opacity">線の不透明度</string>
+    <string name="settings_constellations_lines_opacity_summary">連結線の見えやすさ</string>
 </resources>

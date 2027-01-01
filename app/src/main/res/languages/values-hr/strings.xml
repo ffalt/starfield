@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Crtaj zvijezde zviježđa veće od okolnih zvijezda kako bi se uzorak istaknuo</string>
     <string name="settings_constellations_lines">Linije povezivanja</string>
     <string name="settings_constellations_lines_summary">Crtaj klasične linije koje povezuju zvijezde zviježđa</string>
+    <string name="settings_constellations_lines_opacity">Neprozirnost linija</string>
+    <string name="settings_constellations_lines_opacity_summary">Vidljivost linija povezivanja</string>
 </resources>

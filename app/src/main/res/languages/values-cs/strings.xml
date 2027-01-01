@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Kreslit hvězdy souhvězdí větší než okolní hvězdy, aby obrazec vynikl</string>
     <string name="settings_constellations_lines">Spojovací čáry</string>
     <string name="settings_constellations_lines_summary">Kreslit klasické čáry mezi hvězdami souhvězdí</string>
+    <string name="settings_constellations_lines_opacity">Neprůhlednost čar</string>
+    <string name="settings_constellations_lines_opacity_summary">Jak viditelné jsou spojovací čáry</string>
 </resources>

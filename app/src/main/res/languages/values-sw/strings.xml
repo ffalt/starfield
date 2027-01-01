@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Chora nyota za kundi zikiwa kubwa kuliko nyota zinazozunguka ili muundo uonekane</string>
     <string name="settings_constellations_lines">Mistari ya kuunganisha</string>
     <string name="settings_constellations_lines_summary">Chora mistari ya kawaida inayounganisha nyota za kundi</string>
+    <string name="settings_constellations_lines_opacity">Kutopitisha mwanga kwa mistari</string>
+    <string name="settings_constellations_lines_opacity_summary">Kiwango cha kuonekana kwa mistari ya kuunganisha</string>
 </resources>

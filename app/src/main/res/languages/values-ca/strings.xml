@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Dibuixa les estrelles de la constel·lació més grans que les del camp del voltant perquè el patró destaqui</string>
     <string name="settings_constellations_lines">Línies de connexió</string>
     <string name="settings_constellations_lines_summary">Dibuixa les línies clàssiques que connecten les estrelles d’una constel·lació</string>
+    <string name="settings_constellations_lines_opacity">Opacitat de les línies</string>
+    <string name="settings_constellations_lines_opacity_summary">Com de visibles són les línies de connexió</string>
 </resources>

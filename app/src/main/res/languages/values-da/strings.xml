@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Tegn stjernebilledets stjerner større end de omkringliggende, så mønstret træder frem</string>
     <string name="settings_constellations_lines">Forbindelseslinjer</string>
     <string name="settings_constellations_lines_summary">Tegn de klassiske linjer mellem stjernerne i et stjernebillede</string>
+    <string name="settings_constellations_lines_opacity">Linjernes uigennemsigtighed</string>
+    <string name="settings_constellations_lines_opacity_summary">Hvor synlige forbindelseslinjerne er</string>
 </resources>

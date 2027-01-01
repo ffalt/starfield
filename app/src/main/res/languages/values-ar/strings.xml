@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">رسم نجوم الكوكبة بحجم أكبر من النجوم المحيطة لإبراز النمط</string>
     <string name="settings_constellations_lines">خطوط الربط</string>
     <string name="settings_constellations_lines_summary">رسم الخطوط التقليدية التي تصل بين نجوم الكوكبة</string>
+    <string name="settings_constellations_lines_opacity">عتامة الخطوط</string>
+    <string name="settings_constellations_lines_opacity_summary">مدى وضوح خطوط الربط</string>
 </resources>

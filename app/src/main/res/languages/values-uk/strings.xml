@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Малювати зорі сузір’я більшими за навколишнє зоряне поле, щоб візерунок був помітнішим</string>
     <string name="settings_constellations_lines">Лінії сполучення</string>
     <string name="settings_constellations_lines_summary">Малювати класичні лінії між зорями сузір’я</string>
+    <string name="settings_constellations_lines_opacity">Непрозорість ліній</string>
+    <string name="settings_constellations_lines_opacity_summary">Наскільки помітні лінії сполучення</string>
 </resources>

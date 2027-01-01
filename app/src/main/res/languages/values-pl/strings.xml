@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Rysuj gwiazdy gwiazdozbioru większe od otaczających, aby wyróżnić jego układ</string>
     <string name="settings_constellations_lines">Linie łączące</string>
     <string name="settings_constellations_lines_summary">Rysuj klasyczne linie łączące gwiazdy gwiazdozbioru</string>
+    <string name="settings_constellations_lines_opacity">Nieprzezroczystość linii</string>
+    <string name="settings_constellations_lines_opacity_summary">Widoczność linii łączących</string>
 </resources>

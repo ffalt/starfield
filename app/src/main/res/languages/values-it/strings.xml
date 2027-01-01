@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Disegna le stelle della costellazione più grandi di quelle circostanti, così che lo schema risalti</string>
     <string name="settings_constellations_lines">Linee di collegamento</string>
     <string name="settings_constellations_lines_summary">Disegna le classiche linee che collegano le stelle di una costellazione</string>
+    <string name="settings_constellations_lines_opacity">Opacità delle linee</string>
+    <string name="settings_constellations_lines_opacity_summary">Quanto sono visibili le linee di collegamento</string>
 </resources>

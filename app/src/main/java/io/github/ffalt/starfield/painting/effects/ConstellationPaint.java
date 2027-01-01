@@ -44,7 +44,7 @@ public class ConstellationPaint {
     private static final float FADE = 0.25f;
     private static final float DELAY_MIN = 300f;
     private static final float DELAY_MAX = 900f;
-    private static final int LINE_ALPHA = 90;
+    private static final float ALPHA_SCALE = 255f / 100f;
     private static final float LINE_WIDTH = 0.5f;
 
     private final StarfieldOpts opts;
@@ -179,7 +179,7 @@ public class ConstellationPaint {
         }
         final Paint p = linePaint;
         p.setColor(starPaints[brightness].getColor());
-        p.setAlpha(LINE_ALPHA);
+        p.setAlpha((int) (opts.constellationsLinesOpacity * ALPHA_SCALE));
         p.setStrokeWidth(Math.max(1f, opts.starSize * LINE_WIDTH));
         final float[] cSX = screenX;
         final float[] cSY = screenY;

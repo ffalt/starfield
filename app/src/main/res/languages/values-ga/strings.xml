@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Tarraing réaltaí an réaltbhuíon níos mó ná na réaltaí máguaird chun an patrún a chur chun suntais</string>
     <string name="settings_constellations_lines">Línte ceangail</string>
     <string name="settings_constellations_lines_summary">Tarraing na línte clasaiceacha idir réaltaí réaltbhuíona</string>
+    <string name="settings_constellations_lines_opacity">Teimhneacht na línte</string>
+    <string name="settings_constellations_lines_opacity_summary">Cé chomh soiléir is atá na línte ceangail</string>
 </resources>

@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Dibujar las estrellas de la constelación más grandes que el campo estelar para que destaque el patrón</string>
     <string name="settings_constellations_lines">Líneas de unión</string>
     <string name="settings_constellations_lines_summary">Dibujar las líneas clásicas que unen las estrellas de una constelación</string>
+    <string name="settings_constellations_lines_opacity">Opacidad de las líneas</string>
+    <string name="settings_constellations_lines_opacity_summary">Qué tan visibles son las líneas de unión</string>
 </resources>

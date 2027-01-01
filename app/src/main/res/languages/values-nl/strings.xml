@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Teken sterren van het sterrenbeeld groter dan de omringende sterren, zodat het patroon opvalt</string>
     <string name="settings_constellations_lines">Verbindingslijnen</string>
     <string name="settings_constellations_lines_summary">Teken de klassieke lijnen tussen de sterren van een sterrenbeeld</string>
+    <string name="settings_constellations_lines_opacity">Dekking van de lijnen</string>
+    <string name="settings_constellations_lines_opacity_summary">Hoe zichtbaar de verbindingslijnen zijn</string>
 </resources>

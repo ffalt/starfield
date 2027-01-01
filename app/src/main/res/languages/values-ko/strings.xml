@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">별자리 패턴이 돋보이도록 별자리의 별을 주변 별보다 크게 그립니다</string>
     <string name="settings_constellations_lines">연결선</string>
     <string name="settings_constellations_lines_summary">별자리의 별을 잇는 전통적인 선을 그립니다</string>
+    <string name="settings_constellations_lines_opacity">선 불투명도</string>
+    <string name="settings_constellations_lines_opacity_summary">연결선이 보이는 정도</string>
 </resources>

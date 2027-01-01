@@ -91,4 +91,6 @@
     <string name="settings_constellations_large_summary">Draw constellation stars bigger than the surrounding star field so the pattern stands out</string>
     <string name="settings_constellations_lines">Connecting lines</string>
     <string name="settings_constellations_lines_summary">Draw the classic stick figure lines between the stars of a constellation</string>
+    <string name="settings_constellations_lines_opacity">Line opacity</string>
+    <string name="settings_constellations_lines_opacity_summary">How visible the connecting lines are</string>
 </resources>

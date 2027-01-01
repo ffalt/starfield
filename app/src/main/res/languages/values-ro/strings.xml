@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Desenează stelele constelației mai mari decât cele din jur, pentru ca modelul să iasă în evidență</string>
     <string name="settings_constellations_lines">Linii de conectare</string>
     <string name="settings_constellations_lines_summary">Desenează liniile clasice dintre stelele unei constelații</string>
+    <string name="settings_constellations_lines_opacity">Opacitatea liniilor</string>
+    <string name="settings_constellations_lines_opacity_summary">Cât de vizibile sunt liniile de conectare</string>
 </resources>

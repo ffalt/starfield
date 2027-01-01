@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">வடிவம் தெளிவாகத் தெரிய, விண்மீன் கூட்ட நட்சத்திரங்களைச் சுற்றியுள்ள நட்சத்திரங்களை விடப் பெரியதாக வரைகிறது</string>
     <string name="settings_constellations_lines">இணைப்புக் கோடுகள்</string>
     <string name="settings_constellations_lines_summary">விண்மீன் கூட்டத்தின் நட்சத்திரங்களுக்கு இடையே வழக்கமான கோடுகளை வரைகிறது</string>
+    <string name="settings_constellations_lines_opacity">கோடுகளின் ஒளிபுகாமை</string>
+    <string name="settings_constellations_lines_opacity_summary">இணைப்புக் கோடுகள் எவ்வளவு தெளிவாகத் தெரிகின்றன</string>
 </resources>

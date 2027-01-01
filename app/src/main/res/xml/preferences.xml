@@ -212,6 +212,19 @@
             app:summary="@string/settings_constellations_lines_summary"
             app:title="@string/settings_constellations_lines" />
 
+        <androidx.preference.SeekBarPreference
+            android:defaultValue="@integer/constellations_lines_opacity_default"
+            android:key="constellations_lines_opacity"
+            android:max="@integer/constellations_lines_opacity_max"
+            android:summary="@string/settings_constellations_lines_opacity_summary"
+            android:title="@string/settings_constellations_lines_opacity"
+            app:dependency="constellations_lines"
+            app:iconSpaceReserved="false"
+            app:min="@integer/constellations_lines_opacity_min"
+            app:seekBarIncrement="@integer/constellations_lines_opacity_step"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false" />
+
     </androidx.preference.PreferenceCategory>
 
     <androidx.preference.PreferenceCategory

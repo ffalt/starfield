@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Исцртај звезде сазвежђа веће од околних звезда како би се образац истакао</string>
     <string name="settings_constellations_lines">Линије повезивања</string>
     <string name="settings_constellations_lines_summary">Исцртај класичне линије између звезда сазвежђа</string>
+    <string name="settings_constellations_lines_opacity">Непрозирност линија</string>
+    <string name="settings_constellations_lines_opacity_summary">Колико су видљиве линије повезивања</string>
 </resources>

@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Σχεδίαση των αστεριών του αστερισμού μεγαλύτερων από τα γύρω αστέρια, ώστε να ξεχωρίζει το μοτίβο</string>
     <string name="settings_constellations_lines">Γραμμές σύνδεσης</string>
     <string name="settings_constellations_lines_summary">Σχεδίαση των κλασικών γραμμών που συνδέουν τα αστέρια ενός αστερισμού</string>
+    <string name="settings_constellations_lines_opacity">Αδιαφάνεια γραμμών</string>
+    <string name="settings_constellations_lines_opacity_summary">Πόσο ορατές είναι οι γραμμές σύνδεσης</string>
 </resources>

@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">برای برجسته شدن الگو، ستارگان صورت فلکی را بزرگ‌تر از ستارگان پیرامون رسم کنید</string>
     <string name="settings_constellations_lines">خطوط اتصال</string>
     <string name="settings_constellations_lines_summary">رسم خطوط کلاسیک میان ستارگان یک صورت فلکی</string>
+    <string name="settings_constellations_lines_opacity">تیرگی خطوط</string>
+    <string name="settings_constellations_lines_opacity_summary">میزان وضوح خطوط اتصال</string>
 </resources>

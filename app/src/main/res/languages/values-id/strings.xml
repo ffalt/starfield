@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Gambar bintang rasi lebih besar daripada bintang di sekitarnya agar polanya terlihat jelas</string>
     <string name="settings_constellations_lines">Garis penghubung</string>
     <string name="settings_constellations_lines_summary">Gambar garis klasik yang menghubungkan bintang-bintang dalam suatu rasi</string>
+    <string name="settings_constellations_lines_opacity">Opasitas garis</string>
+    <string name="settings_constellations_lines_opacity_summary">Seberapa terlihat garis penghubung</string>
 </resources>

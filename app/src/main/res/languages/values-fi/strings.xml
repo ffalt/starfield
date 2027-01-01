@@ -92,4 +92,6 @@
     <string name="settings_constellations_large_summary">Piirrä tähtikuvion tähdet ympäröivää tähtikenttää suurempina, jotta kuvio erottuu</string>
     <string name="settings_constellations_lines">Yhdysviivat</string>
     <string name="settings_constellations_lines_summary">Piirrä tähtikuvion tähtien väliset perinteiset viivat</string>
+    <string name="settings_constellations_lines_opacity">Viivojen peittävyys</string>
+    <string name="settings_constellations_lines_opacity_summary">Yhdysviivojen näkyvyys</string>
 </resources>

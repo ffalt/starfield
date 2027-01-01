@@ -61,6 +61,7 @@ public class StarfieldPrefs {
     public static final String SHARED_PREFS_CONSTELLATIONS_FREQUENCY = "constellations_frequency";
     public static final String SHARED_PREFS_CONSTELLATIONS_LARGE = "constellations_large";
     public static final String SHARED_PREFS_CONSTELLATIONS_LINES = "constellations_lines";
+    public static final String SHARED_PREFS_CONSTELLATIONS_LINES_OPACITY = "constellations_lines_opacity";
     public static final String SHARED_PREFS_NEBULA_ENABLED = "nebula_enabled";
     public static final String SHARED_PREFS_NEBULA_COLOR = "nebula_color";
     public static final String SHARED_PREFS_NEBULA_COUNT = "nebula_count";
