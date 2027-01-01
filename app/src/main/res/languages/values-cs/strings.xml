@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Četnost</string>
     <string name="settings_meteor_spawn_probability_summary">Průměrná doba mezi meteory: %1$s</string>
+    <string name="settings_meteor_speed">Rychlost</string>
+    <string name="settings_meteor_speed_summary">Jak rychle meteory přelétají přes obrazovku</string>
     <string name="error_wallpaper_picker_not_found">Výběr tapety nelze otevřít. Nastavte tapetu ručně v nastavení zařízení.</string>
     <string name="settings_group_background">Pozadí</string>
     <string name="settings_bg_color">Barva pozadí</string>

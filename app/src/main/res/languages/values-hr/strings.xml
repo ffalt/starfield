@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Učestalost</string>
     <string name="settings_meteor_spawn_probability_summary">Prosječno vrijeme između meteora: %1$s</string>
+    <string name="settings_meteor_speed">Brzina</string>
+    <string name="settings_meteor_speed_summary">Koliko brzo meteori prelijeću zaslon</string>
     <string name="error_wallpaper_picker_not_found">Nije moguće otvoriti odabir pozadine. Postavi pozadinu ručno u postavkama uređaja.</string>
     <string name="settings_group_background">Pozadina</string>
     <string name="settings_bg_color">Boja pozadine</string>

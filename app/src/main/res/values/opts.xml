@@ -21,6 +21,10 @@
     <integer name="meteor_spawn_probability_min">1</integer>
     <integer name="meteor_spawn_probability_step">1</integer>
     <integer name="meteor_spawn_probability_max">200</integer>
+    <integer name="meteor_speed_default">100</integer>
+    <integer name="meteor_speed_min">50</integer>
+    <integer name="meteor_speed_max">300</integer>
+    <integer name="meteor_speed_step">10</integer>
     <integer name="fps_step">10</integer>
     <integer name="fps_min">30</integer>
     <integer name="fps_max">120</integer>

@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Frekuensi</string>
     <string name="settings_meteor_spawn_probability_summary">Waktu rata-rata antarmeteor: %1$s</string>
+    <string name="settings_meteor_speed">Kecepatan</string>
+    <string name="settings_meteor_speed_summary">Seberapa cepat meteor melintasi layar</string>
     <string name="error_wallpaper_picker_not_found">Pemilih wallpaper tidak dapat dibuka. Atur wallpaper secara manual dari pengaturan perangkat.</string>
     <string name="settings_group_background">Latar belakang</string>
     <string name="settings_bg_color">Warna latar belakang</string>

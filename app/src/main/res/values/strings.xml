@@ -62,6 +62,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Frequency</string>
     <string name="settings_meteor_spawn_probability_summary">Average time between meteors: %1$s</string>
+    <string name="settings_meteor_speed">Speed</string>
+    <string name="settings_meteor_speed_summary">How fast meteors fly across the screen</string>
     <string name="error_wallpaper_picker_not_found">Unable to open wallpaper picker. Please set the wallpaper manually from your device settings.</string>
     <string name="settings_group_background">Background</string>
     <string name="settings_bg_color">Background color</string>

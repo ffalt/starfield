@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Taajuus</string>
     <string name="settings_meteor_spawn_probability_summary">Meteorien keskimääräinen väli: %1$s</string>
+    <string name="settings_meteor_speed">Nopeus</string>
+    <string name="settings_meteor_speed_summary">Kuinka nopeasti meteorit lentävät näytön poikki</string>
     <string name="error_wallpaper_picker_not_found">Taustakuvan valitsinta ei voitu avata. Aseta taustakuva manuaalisesti laitteen asetuksista.</string>
     <string name="settings_group_background">Tausta</string>
     <string name="settings_bg_color">Taustaväri</string>

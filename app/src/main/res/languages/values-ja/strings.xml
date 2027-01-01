@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">頻度</string>
     <string name="settings_meteor_spawn_probability_summary">流星の平均間隔: %1$s</string>
+    <string name="settings_meteor_speed">速度</string>
+    <string name="settings_meteor_speed_summary">流星が画面を横切る速さ</string>
     <string name="error_wallpaper_picker_not_found">壁紙の選択画面を開けません。端末の設定から壁紙を手動で設定してください。</string>
     <string name="settings_group_background">背景</string>
     <string name="settings_bg_color">背景色</string>

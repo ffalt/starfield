@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Fréquence</string>
     <string name="settings_meteor_spawn_probability_summary">Temps moyen entre deux météores: %1$s</string>
+    <string name="settings_meteor_speed">Vitesse</string>
+    <string name="settings_meteor_speed_summary">Vitesse à laquelle les météores traversent l’écran</string>
     <string name="error_wallpaper_picker_not_found">Impossible d’ouvrir le sélecteur de fond d’écran. Définissez le fond d’écran manuellement dans les paramètres de l’appareil.</string>
     <string name="settings_group_background">Arrière-plan</string>
     <string name="settings_bg_color">Couleur d’arrière-plan</string>

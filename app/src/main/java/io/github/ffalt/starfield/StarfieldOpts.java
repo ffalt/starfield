@@ -52,6 +52,7 @@ public class StarfieldOpts {
     public int trailColorEnd;
     public boolean meteorsEnabled;
     public float meteorSpawnProb;
+    public int meteorSpeed;
     public int meteorColorStart;
     public int meteorColorEnd;
     public boolean followScreen;

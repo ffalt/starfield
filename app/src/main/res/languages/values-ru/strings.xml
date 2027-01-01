@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary"></string>
     <string name="settings_meteor_spawn_probability">Частота</string>
     <string name="settings_meteor_spawn_probability_summary">Среднее время между метеорами: %1$s</string>
+    <string name="settings_meteor_speed">Скорость</string>
+    <string name="settings_meteor_speed_summary">Насколько быстро метеоры пролетают по экрану</string>
     <string name="error_wallpaper_picker_not_found">Не удалось открыть выбор обоев. Пожалуйста, установите обои вручную в настройках устройства.</string>
     <string name="settings_group_background">Фон</string>
     <string name="settings_bg_color">Цвет фона</string>

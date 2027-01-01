@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Sıklık</string>
     <string name="settings_meteor_spawn_probability_summary">Gök taşları arasındaki ortalama süre: %1$s</string>
+    <string name="settings_meteor_speed">Hız</string>
+    <string name="settings_meteor_speed_summary">Gök taşlarının ekrandan ne kadar hızlı geçtiği</string>
     <string name="error_wallpaper_picker_not_found">Duvar kağıdı seçici açılamadı. Lütfen duvar kağıdını cihaz ayarlarından elle belirleyin.</string>
     <string name="settings_group_background">Arka plan</string>
     <string name="settings_bg_color">Arka plan rengi</string>

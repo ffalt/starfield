@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">بسامد</string>
     <string name="settings_meteor_spawn_probability_summary">میانگین زمان بین شهاب‌ها: %1$s</string>
+    <string name="settings_meteor_speed">سرعت</string>
+    <string name="settings_meteor_speed_summary">سرعت عبور شهاب‌ها از صفحه</string>
     <string name="error_wallpaper_picker_not_found">باز کردن انتخاب‌گر پس‌زمینه ممکن نیست. لطفاً پس‌زمینه را از تنظیمات دستگاه به‌صورت دستی انتخاب کنید.</string>
     <string name="settings_group_background">پس‌زمینه</string>
     <string name="settings_bg_color">رنگ پس‌زمینه</string>

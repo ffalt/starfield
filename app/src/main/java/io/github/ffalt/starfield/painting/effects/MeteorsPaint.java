@@ -155,7 +155,8 @@ public class MeteorsPaint {
         final float[] mvx = meteorsVx;
         final float[] mvy = meteorsVy;
         final float[] ml = meteorsLife;
-        float sm = speedModifier * ts;
+        float lifeStep = opts.meteorSpeed * 0.01f * ts;
+        float sm = speedModifier * lifeStep;
         float w = opts.width;
         float h = opts.height;
         int n = active.length;
@@ -165,7 +166,7 @@ public class MeteorsPaint {
             }
             mx[i] += mvx[i] * sm;
             my[i] += mvy[i] * sm;
-            ml[i] -= ts;
+            ml[i] -= lifeStep;
             float x = mx[i];
             float y = my[i];
             if (ml[i] <= 0f || x < -50f || x > w + 50f || y < -50f || y > h + 50f) {

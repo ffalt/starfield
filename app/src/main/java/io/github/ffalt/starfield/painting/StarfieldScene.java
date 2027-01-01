@@ -253,6 +253,10 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
         if (meteorSpawnProb != opts.meteorSpawnProb) {
             opts.meteorSpawnProb = meteorSpawnProb;
         }
+        int meteorSpeed = prefs.getInt(StarfieldPrefs.SHARED_PREFS_METEOR_SPEED, res.getInteger(R.integer.meteor_speed_default));
+        if (meteorSpeed != opts.meteorSpeed) {
+            opts.meteorSpeed = meteorSpeed;
+        }
         int storedFps = prefs.getInt(StarfieldPrefs.SHARED_PREFS_FPS, res.getInteger(R.integer.fps_default));
         int fps = Math.max(res.getInteger(R.integer.fps_min), Math.min(res.getInteger(R.integer.fps_max), storedFps));
         if (fps != opts.fps) {

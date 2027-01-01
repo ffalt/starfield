@@ -148,6 +148,19 @@
             app:title="@string/settings_meteor_spawn_probability"
             app:updatesContinuously="false" />
 
+        <androidx.preference.SeekBarPreference
+            android:defaultValue="@integer/meteor_speed_default"
+            android:key="meteor_speed"
+            android:max="@integer/meteor_speed_max"
+            android:summary="@string/settings_meteor_speed_summary"
+            android:title="@string/settings_meteor_speed"
+            app:dependency="meteors_enabled"
+            app:iconSpaceReserved="false"
+            app:min="@integer/meteor_speed_min"
+            app:seekBarIncrement="@integer/meteor_speed_step"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="false" />
+
         <com.jaredrummler.android.colorpicker.ColorPreferenceCompat
             android:defaultValue="@color/meteor_color_start_default"
             android:key="meteor_color_start"

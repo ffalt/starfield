@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Marudio</string>
     <string name="settings_meteor_spawn_probability_summary">Muda wa wastani kati ya vimondo: %1$s</string>
+    <string name="settings_meteor_speed">Kasi</string>
+    <string name="settings_meteor_speed_summary">Kasi ya vimondo kupita kwenye skrini</string>
     <string name="error_wallpaper_picker_not_found">Kichagua mandhari hakikuweza kufunguliwa. Weka mandhari wewe mwenyewe kwenye mipangilio ya kifaa.</string>
     <string name="settings_group_background">Mandharinyuma</string>
     <string name="settings_bg_color">Rangi ya mandharinyuma</string>

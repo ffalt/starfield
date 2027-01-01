@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Frequenza</string>
     <string name="settings_meteor_spawn_probability_summary">Tempo medio tra una meteora e l’altra: %1$s</string>
+    <string name="settings_meteor_speed">Velocità</string>
+    <string name="settings_meteor_speed_summary">Quanto velocemente le meteore attraversano lo schermo</string>
     <string name="error_wallpaper_picker_not_found">Impossibile aprire il selettore degli sfondi. Imposta lo sfondo manualmente dalle impostazioni del dispositivo.</string>
     <string name="settings_group_background">Sfondo</string>
     <string name="settings_bg_color">Colore di sfondo</string>

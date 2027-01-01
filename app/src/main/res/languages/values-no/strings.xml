@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Frekvens</string>
     <string name="settings_meteor_spawn_probability_summary">Gjennomsnittlig tid mellom meteorer: %1$s</string>
+    <string name="settings_meteor_speed">Hastighet</string>
+    <string name="settings_meteor_speed_summary">Hvor raskt meteorer flyr over skjermen</string>
     <string name="error_wallpaper_picker_not_found">Kunne ikke åpne bakgrunnsvelgeren. Angi bakgrunnen manuelt i enhetsinnstillingene.</string>
     <string name="settings_group_background">Bakgrunn</string>
     <string name="settings_bg_color">Bakgrunnsfarge</string>

@@ -63,6 +63,8 @@
     <string name="settings_meteor_color_end_summary" />
     <string name="settings_meteor_spawn_probability">Учесталост</string>
     <string name="settings_meteor_spawn_probability_summary">Просечно време између метеора: %1$s</string>
+    <string name="settings_meteor_speed">Брзина</string>
+    <string name="settings_meteor_speed_summary">Колико брзо метеори прелећу екран</string>
     <string name="error_wallpaper_picker_not_found">Није могуће отворити избор позадине. Поставите позадину ручно у подешавањима уређаја.</string>
     <string name="settings_group_background">Позадина</string>
     <string name="settings_bg_color">Боја позадине</string>
