@@ -17,11 +17,13 @@
  *
  * --
  *
- * Starfield may be used and distributed under the terms of the GPLv3, which
- * are available at: http://www.gnu.org/licenses/gpl-3.0.html
+ * The license text is available at: http://www.gnu.org/licenses/gpl-3.0.html
  *
- * If you would like to embed or publish Starfield into as a commercial application or
- * redistribute it in a modified binary form, contact ffalt at
+ * If you use Starfield in your own project or redistribute a modified version,
+ * ffalt would be happy to hear about it, but this is not required.
+ *
+ * If you would like to use Starfield under different terms, for example in a
+ * closed-source application, contact ffalt at
  * https://github.com/ffalt/starfield
  */
 
