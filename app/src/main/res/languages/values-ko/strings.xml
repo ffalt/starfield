@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">유성 꼬리 색상</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">유성 출현 확률</string>
-    <string name="settings_meteor_spawn_probability_summary">유성이 나타날 확률 (프레임당)</string>
+    <string name="settings_meteor_spawn_probability">빈도</string>
+    <string name="settings_meteor_spawn_probability_summary">유성 사이의 평균 시간: %1$s</string>
     <string name="error_wallpaper_picker_not_found">배경화면 선택기를 열 수 없습니다. 기기 설정에서 배경화면을 직접 설정하세요.</string>
     <string name="settings_group_background">배경</string>
     <string name="settings_bg_color">배경색</string>

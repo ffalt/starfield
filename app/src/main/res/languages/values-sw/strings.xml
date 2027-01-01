@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Rangi ya mkia wa kimondo</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Uwezekano wa kutokea kwa kimondo</string>
-    <string name="settings_meteor_spawn_probability_summary">Uwezekano wa kimondo kutokea (kwa kila fremu)</string>
+    <string name="settings_meteor_spawn_probability">Marudio</string>
+    <string name="settings_meteor_spawn_probability_summary">Muda wa wastani kati ya vimondo: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Kichagua mandhari hakikuweza kufunguliwa. Weka mandhari wewe mwenyewe kwenye mipangilio ya kifaa.</string>
     <string name="settings_group_background">Mandharinyuma</string>
     <string name="settings_bg_color">Rangi ya mandharinyuma</string>

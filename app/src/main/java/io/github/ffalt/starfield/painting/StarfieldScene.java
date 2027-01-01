@@ -249,7 +249,7 @@ public abstract class StarfieldScene implements SurfaceHolderParent, SharedPrefe
             opts.meteorColorEnd = meteorColorEnd;
             update = true;
         }
-        float meteorSpawnProb = prefs.getInt(StarfieldPrefs.SHARED_PREFS_METEORS_PROBABILITY, res.getInteger(R.integer.meteor_spawn_probability_default)) / 10000f;
+        float meteorSpawnProb = prefs.getInt(StarfieldPrefs.SHARED_PREFS_METEORS_PROBABILITY, res.getInteger(R.integer.meteor_spawn_probability_default)) / StarfieldOpts.METEOR_PROBABILITY_SCALE;
         if (meteorSpawnProb != opts.meteorSpawnProb) {
             opts.meteorSpawnProb = meteorSpawnProb;
         }

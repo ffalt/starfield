@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Dath eireaball an mheitéir</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Dóchúlacht go dtiocfaidh meitéar</string>
-    <string name="settings_meteor_spawn_probability_summary">Dóchúlacht go dtiocfaidh meitéar (in aghaidh an fhráma)</string>
+    <string name="settings_meteor_spawn_probability">Minicíocht</string>
+    <string name="settings_meteor_spawn_probability_summary">Meánam idir meitéir: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Níorbh fhéidir roghnóir an chúlpháipéir a oscailt. Socraigh an cúlpháipéar de láimh i socruithe do ghléis.</string>
     <string name="settings_group_background">Cúlra</string>
     <string name="settings_bg_color">Dath an chúlra</string>

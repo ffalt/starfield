@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary"></string>
     <string name="settings_meteor_color_end">Spurfarbe</string>
     <string name="settings_meteor_color_end_summary"></string>
-    <string name="settings_meteor_spawn_probability">Wahrscheinlichkeit für Meteore</string>
-    <string name="settings_meteor_spawn_probability_summary">Wahrscheinlichkeit, dass pro Frame ein Meteorit erscheint</string>
+    <string name="settings_meteor_spawn_probability">Häufigkeit</string>
+    <string name="settings_meteor_spawn_probability_summary">Durchschnittliche Zeit zwischen Meteoren: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Hintergrundbild-Auswahl konnte nicht geöffnet werden. Bitte legen Sie das Hintergrundbild manuell in den Geräteeinstellungen fest.</string>
     <string name="settings_group_background">Hintergrund</string>
     <string name="settings_bg_color">Hintergrundfarbe</string>

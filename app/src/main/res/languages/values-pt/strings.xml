@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Cor da cauda do meteoro</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Probabilidade de aparecimento de meteoros</string>
-    <string name="settings_meteor_spawn_probability_summary">Probabilidade de um meteoro aparecer (por fotograma)</string>
+    <string name="settings_meteor_spawn_probability">Frequência</string>
+    <string name="settings_meteor_spawn_probability_summary">Tempo médio entre meteoros: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Não foi possível abrir o seletor de papéis de parede. Defina o papel de parede manualmente nas configurações do dispositivo.</string>
     <string name="settings_group_background">Fundo</string>
     <string name="settings_bg_color">Cor de fundo</string>

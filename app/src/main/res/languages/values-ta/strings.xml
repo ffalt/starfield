@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">விண்கல்லின் வால் நிறம்</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">விண்கல் தோன்றும் நிகழ்தகவு</string>
-    <string name="settings_meteor_spawn_probability_summary">ஒரு விண்கல் தோன்றும் நிகழ்தகவு (ஒவ்வொரு பிரேமிலும்)</string>
+    <string name="settings_meteor_spawn_probability">அடிக்கடி தோன்றுதல்</string>
+    <string name="settings_meteor_spawn_probability_summary">விண்கற்களுக்கு இடையிலான சராசரி நேரம்: %1$s</string>
     <string name="error_wallpaper_picker_not_found">வால்பேப்பர் தேர்வியைத் திறக்க முடியவில்லை. சாதன அமைப்புகளில் இருந்து வால்பேப்பரை கைமுறையாக அமைக்கவும்.</string>
     <string name="settings_group_background">பின்னணி</string>
     <string name="settings_bg_color">பின்னணி நிறம்</string>

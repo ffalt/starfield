@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">流星の尾の色</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">流星の出現確率</string>
-    <string name="settings_meteor_spawn_probability_summary">流星が出現する確率（フレームごと）</string>
+    <string name="settings_meteor_spawn_probability">頻度</string>
+    <string name="settings_meteor_spawn_probability_summary">流星の平均間隔: %1$s</string>
     <string name="error_wallpaper_picker_not_found">壁紙の選択画面を開けません。端末の設定から壁紙を手動で設定してください。</string>
     <string name="settings_group_background">背景</string>
     <string name="settings_bg_color">背景色</string>

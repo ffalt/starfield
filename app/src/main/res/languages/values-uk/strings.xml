@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Колір хвоста метеора</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Імовірність появи метеора</string>
-    <string name="settings_meteor_spawn_probability_summary">Імовірність появи метеора (за кадр)</string>
+    <string name="settings_meteor_spawn_probability">Частота</string>
+    <string name="settings_meteor_spawn_probability_summary">Середній час між метеорами: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Не вдалося відкрити вибір шпалер. Встановіть шпалери вручну в налаштуваннях пристрою.</string>
     <string name="settings_group_background">Тло</string>
     <string name="settings_bg_color">Колір тла</string>

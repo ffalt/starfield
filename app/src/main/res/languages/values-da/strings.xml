@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Meteorhalens farve</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Sandsynlighed for meteor</string>
-    <string name="settings_meteor_spawn_probability_summary">Sandsynligheden for, at en meteor dukker op (pr. billede)</string>
+    <string name="settings_meteor_spawn_probability">Hyppighed</string>
+    <string name="settings_meteor_spawn_probability_summary">Gennemsnitlig tid mellem meteorer: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Baggrundsvælgeren kunne ikke åbnes. Angiv baggrunden manuelt i enhedens indstillinger.</string>
     <string name="settings_group_background">Baggrund</string>
     <string name="settings_bg_color">Baggrundsfarve</string>

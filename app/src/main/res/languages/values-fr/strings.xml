@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Couleur de la traînée du météore</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Probabilité d’apparition d’un météore</string>
-    <string name="settings_meteor_spawn_probability_summary">Probabilité qu’un météore apparaisse (par image)</string>
+    <string name="settings_meteor_spawn_probability">Fréquence</string>
+    <string name="settings_meteor_spawn_probability_summary">Temps moyen entre deux météores: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Impossible d’ouvrir le sélecteur de fond d’écran. Définissez le fond d’écran manuellement dans les paramètres de l’appareil.</string>
     <string name="settings_group_background">Arrière-plan</string>
     <string name="settings_bg_color">Couleur d’arrière-plan</string>

@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Gök taşı kuyruğu rengi</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Gök taşı oluşma olasılığı</string>
-    <string name="settings_meteor_spawn_probability_summary">Bir gök taşının görünme olasılığı (kare başına)</string>
+    <string name="settings_meteor_spawn_probability">Sıklık</string>
+    <string name="settings_meteor_spawn_probability_summary">Gök taşları arasındaki ortalama süre: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Duvar kağıdı seçici açılamadı. Lütfen duvar kağıdını cihaz ayarlarından elle belirleyin.</string>
     <string name="settings_group_background">Arka plan</string>
     <string name="settings_bg_color">Arka plan rengi</string>

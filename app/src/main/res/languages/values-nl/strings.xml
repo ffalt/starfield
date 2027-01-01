@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Kleur van de meteoorstaart</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Kans op een meteoor</string>
-    <string name="settings_meteor_spawn_probability_summary">De kans dat een meteoor verschijnt (per beeld)</string>
+    <string name="settings_meteor_spawn_probability">Frequentie</string>
+    <string name="settings_meteor_spawn_probability_summary">Gemiddelde tijd tussen meteoren: %1$s</string>
     <string name="error_wallpaper_picker_not_found">De achtergrondkiezer kan niet worden geopend. Stel de achtergrond handmatig in via de apparaatinstellingen.</string>
     <string name="settings_group_background">Achtergrond</string>
     <string name="settings_bg_color">Achtergrondkleur</string>

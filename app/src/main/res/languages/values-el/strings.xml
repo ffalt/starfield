@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Χρώμα ουράς μετεωρίτη</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Πιθανότητα εμφάνισης μετεωρίτη</string>
-    <string name="settings_meteor_spawn_probability_summary">Πιθανότητα εμφάνισης μετεωρίτη (ανά καρέ)</string>
+    <string name="settings_meteor_spawn_probability">Συχνότητα</string>
+    <string name="settings_meteor_spawn_probability_summary">Μέσος χρόνος μεταξύ μετεωριτών: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Δεν ήταν δυνατό το άνοιγμα της επιλογής ταπετσαρίας. Ορίστε την ταπετσαρία χειροκίνητα από τις ρυθμίσεις της συσκευής.</string>
     <string name="settings_group_background">Φόντο</string>
     <string name="settings_bg_color">Χρώμα φόντου</string>

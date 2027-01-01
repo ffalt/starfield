@@ -33,6 +33,9 @@ import android.app.Activity;
 import android.app.Dialog;
 import android.content.SharedPreferences;
 import android.content.res.Resources;
+import android.icu.text.MeasureFormat;
+import android.icu.util.Measure;
+import android.icu.util.MeasureUnit;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
@@ -80,6 +83,15 @@ public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
                     return true;
                 });
             }
+            Preference meteorPref = findPreference(StarfieldPrefs.SHARED_PREFS_METEORS_PROBABILITY);
+            if (meteorPref != null) {
+                meteorPref.setOnPreferenceChangeListener((preference, newValue) -> {
+                    updateMeteorSummary(preference, (int) newValue);
+                    return true;
+                });
+                updateMeteorSummary(meteorPref, prefs.getInt(StarfieldPrefs.SHARED_PREFS_METEORS_PROBABILITY,
+                        res.getInteger(R.integer.meteor_spawn_probability_default)));
+            }
             updateVLabels(prefs.getInt(StarfieldPrefs.SHARED_PREFS_MIN_V, res.getInteger(R.integer.min_v_default)),
                     prefs.getInt(StarfieldPrefs.SHARED_PREFS_MAX_V, res.getInteger(R.integer.max_v_default)));
         }
@@ -102,6 +114,13 @@ public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
             minVPref.setTitle(getString(R.string.settings_min_speed));
             maxVPref.setTitle(getString(R.string.settings_max_speed));
         }
+    }
+
+    private void updateMeteorSummary(Preference preference, int probability) {
+        int seconds = StarfieldOpts.averageSecondsBetweenMeteors(probability);
+        String interval = MeasureFormat.getInstance(getResources().getConfiguration().getLocales().get(0), MeasureFormat.FormatWidth.SHORT)
+                .format(new Measure(seconds, MeasureUnit.SECOND));
+        preference.setSummary(getString(R.string.settings_meteor_spawn_probability_summary, interval));
     }
 
     public void askForResetPreference() {

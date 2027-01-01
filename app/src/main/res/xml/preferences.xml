@@ -145,7 +145,6 @@
             app:seekBarIncrement="@integer/meteor_spawn_probability_step"
             app:showSeekBarValue="true"
             app:dependency="meteors_enabled"
-            app:summary="@string/settings_meteor_spawn_probability_summary"
             app:title="@string/settings_meteor_spawn_probability"
             app:updatesContinuously="false" />
 

@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">لون ذيل الشهاب</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">احتمالية ظهور الشهاب</string>
-    <string name="settings_meteor_spawn_probability_summary">احتمالية ظهور شهاب (في كل إطار)</string>
+    <string name="settings_meteor_spawn_probability">التكرار</string>
+    <string name="settings_meteor_spawn_probability_summary">متوسط الوقت بين الشهب: %1$s</string>
     <string name="error_wallpaper_picker_not_found">تعذر فتح أداة اختيار الخلفية. يُرجى تعيين الخلفية يدويًا من إعدادات الجهاز.</string>
     <string name="settings_group_background">الخلفية</string>
     <string name="settings_bg_color">لون الخلفية</string>

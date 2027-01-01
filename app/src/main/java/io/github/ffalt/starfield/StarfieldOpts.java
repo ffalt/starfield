@@ -34,6 +34,7 @@ import android.content.SharedPreferences;
 
 public class StarfieldOpts {
     public static final int METEOR_MAX_COUNT = 3;
+    public static final float METEOR_PROBABILITY_SCALE = 10000f;
     private static final float REFERENCE_FPS = 60f;
     private static final double NANOS_PER_SECOND = 1_000_000_000.0;
     private static final float MAX_TIME_SCALE = 4f;
@@ -81,6 +82,10 @@ public class StarfieldOpts {
     public int fps;
     public long frameIntervalNanos = Math.round(NANOS_PER_SECOND / REFERENCE_FPS);
     public float timeScale = 1f;
+
+    public static int averageSecondsBetweenMeteors(int probability) {
+        return Math.round(METEOR_PROBABILITY_SCALE / (probability * REFERENCE_FPS));
+    }
 
     public void updateFPS(int newFps) {
         this.fps = Math.max(1, newFps);

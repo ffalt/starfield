@@ -61,8 +61,8 @@
     <string name="settings_meteor_color_start_summary" />
     <string name="settings_meteor_color_end">Meteorin pyrstön väri</string>
     <string name="settings_meteor_color_end_summary" />
-    <string name="settings_meteor_spawn_probability">Meteorin ilmestymistodennäköisyys</string>
-    <string name="settings_meteor_spawn_probability_summary">Meteorin ilmestymistodennäköisyys (kuvaa kohti)</string>
+    <string name="settings_meteor_spawn_probability">Taajuus</string>
+    <string name="settings_meteor_spawn_probability_summary">Meteorien keskimääräinen väli: %1$s</string>
     <string name="error_wallpaper_picker_not_found">Taustakuvan valitsinta ei voitu avata. Aseta taustakuva manuaalisesti laitteen asetuksista.</string>
     <string name="settings_group_background">Tausta</string>
     <string name="settings_bg_color">Taustaväri</string>
