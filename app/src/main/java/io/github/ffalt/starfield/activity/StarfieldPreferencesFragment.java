@@ -30,13 +30,14 @@
 package io.github.ffalt.starfield.activity;
 
 import android.app.Activity;
-import android.content.Context;
+import android.app.Dialog;
 import android.content.SharedPreferences;
 import android.content.res.Resources;
 import android.os.Bundle;
 
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
+import androidx.fragment.app.DialogFragment;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceManager;
@@ -47,6 +48,7 @@ import io.github.ffalt.starfield.StarfieldPrefs;
 
 public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
     public static final String RESET_PREFERENCE_KEY = "reset";
+    private static final String RESET_DIALOG_TAG = "reset_dialog";
     public Preference minVPref;
     public Preference maxVPref;
 
@@ -78,6 +80,8 @@ public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
                     return true;
                 });
             }
+            updateVLabels(prefs.getInt(StarfieldPrefs.SHARED_PREFS_MIN_V, res.getInteger(R.integer.min_v_default)),
+                    prefs.getInt(StarfieldPrefs.SHARED_PREFS_MAX_V, res.getInteger(R.integer.max_v_default)));
         }
     }
 
@@ -101,16 +105,7 @@ public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
     }
 
     public void askForResetPreference() {
-        Context context = getContext();
-        if (context == null) {
-            return;
-        }
-        new AlertDialog.Builder(context)
-                .setTitle(R.string.reset_settings_title)
-                .setMessage(R.string.reset_settings_confirmation)
-                .setIcon(android.R.drawable.ic_dialog_alert)
-                .setPositiveButton(R.string.yes, (dialog, whichButton) -> resetPreference())
-                .setNegativeButton(R.string.no, null).show();
+        new ResetDialogFragment().show(getChildFragmentManager(), RESET_DIALOG_TAG);
     }
 
     public void resetPreference() {
@@ -124,5 +119,20 @@ public class StarfieldPreferencesFragment extends PreferenceFragmentCompat {
         editor.apply();
         parent.finish();
         startActivity(parent.getIntent());
+    }
+
+    public static class ResetDialogFragment extends DialogFragment {
+        @NonNull
+        @Override
+        public Dialog onCreateDialog(Bundle savedInstanceState) {
+            return new AlertDialog.Builder(requireContext())
+                    .setTitle(R.string.reset_settings_title)
+                    .setMessage(R.string.reset_settings_confirmation)
+                    .setIcon(android.R.drawable.ic_dialog_alert)
+                    .setPositiveButton(R.string.yes, (dialog, whichButton) ->
+                            ((StarfieldPreferencesFragment) requireParentFragment()).resetPreference())
+                    .setNegativeButton(R.string.no, null)
+                    .create();
+        }
     }
 }
