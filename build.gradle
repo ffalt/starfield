@@ -205,7 +205,14 @@ tasks.register('gitFdroidChangelogTask') {
         def commits = collectCommits(prevTag, project.version)
         def versionCode = calculateAndroidVersionCode(project.version)
         def target = new File("${rootDir}/fastlane/metadata/android/en-US/changelogs/${versionCode}.txt")
-        target.text = commits.collect { commitBullet(it, false) }.join('\n') + '\n'
+        def maxLength = 500
+        def bullets = commits.collect { commitBullet(it, false) }
+        def text = bullets.join('\n') + '\n'
+        while (text.length() > maxLength) {
+            bullets = bullets.init()
+            text = (bullets + ' - and more').join('\n') + '\n'
+        }
+        target.text = text
     }
 }
 

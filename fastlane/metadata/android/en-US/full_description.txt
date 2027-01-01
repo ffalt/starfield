@@ -10,6 +10,7 @@ Features:
   - Star trails with configurable gradient colors
   - Meteors with adjustable frequency and customizable head/tail colors
   - Nebula clouds that drift slowly behind the stars, with adjustable count, opacity and movement
+  - Real constellations to fly through, with adjustable frequency and optional connecting lines
 - Background
   - Custom background color
   - Optional radial gradient that blends from a center color outward
