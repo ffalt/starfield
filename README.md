@@ -86,7 +86,7 @@ This project is licensed under the **GPL 3.0** license. See [`LICENSE`](./LICENS
 
 ## 🔨 Building from source
 
-**Requirements:** Java JDK 11+, Android SDK, Gradle wrapper (already included)
+**Requirements:** Java JDK 21, Android SDK, Gradle wrapper (already included)
 
 ```bash
 # Clone the repository
